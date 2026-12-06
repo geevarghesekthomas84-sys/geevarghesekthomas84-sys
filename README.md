@@ -4,7 +4,7 @@
 <a href="https://itgg.space"><img width="100%" alt="Geevarghese K Thomas — Cyber Security · Red team ops, AI-driven offensive security, builder" src="https://raw.githubusercontent.com/geevarghesekthomas84-sys/geevarghesekthomas84-sys/main/assets/hero.svg" /></a>
 
 <a href="https://itgg.space"><img src="https://img.shields.io/badge/PORTFOLIO-itgg.space-c8ff4a?style=for-the-badge&labelColor=0b0c0b" alt="Portfolio: itgg.space"/></a>
-<a href="https://itgg.space/library.html"><img src="https://img.shields.io/badge/LIBRARY-22_projects-c8ff4a?style=for-the-badge&labelColor=0b0c0b" alt="Project library"/></a>
+<a href="https://itgg.space/library.html"><img src="https://img.shields.io/badge/LIBRARY-23_projects-c8ff4a?style=for-the-badge&labelColor=0b0c0b" alt="Project library"/></a>
 <a href="https://pypi.org/project/redpilot/"><img src="https://img.shields.io/pypi/v/redpilot?style=for-the-badge&label=REDPILOT&labelColor=0b0c0b&color=ff2e63" alt="RedPilot on PyPI"/></a>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=3200&pause=900&color=C8FF4A&center=true&vCenter=true&width=640&height=44&lines=%24+whoami+%E2%86%92+geevarghese+k+thomas+(gg);Red+team+ops+%C2%B7+APT+simulation;AI-orchestrated+offensive+security;I+don't+break+things.+I+find+ways+in." alt="Typing intro" />
@@ -142,9 +142,18 @@ Search Material Icons, Material Symbols and original SVGs, compare styles and do
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### `12` 🏴‍☠️ [One Piece ITGG](https://onepiece.itgg.space)
+Interactive One Piece fan site — swipe through all 10 Straw Hat crew members with wanted posters and bounties, combat dossiers, signature moves, a poster gallery and a theme-song jukebox.
+<br><img src="https://img.shields.io/badge/JavaScript-0b0c0b?style=flat-square&logo=javascript&logoColor=c8ff4a"/> <img src="https://img.shields.io/badge/Creative-ffd23f?style=flat-square"/> <a href="https://onepiece.itgg.space"><img src="https://img.shields.io/badge/live_demo_↗-c8ff4a?style=flat-square&labelColor=0b0c0b"/></a>
+
+</td>
+</tr>
 </table>
 
-<p align="center"><a href="https://itgg.space/library.html"><b>→ see all 22 projects in the library</b></a></p>
+<p align="center"><a href="https://itgg.space/library.html"><b>→ see all 23 projects in the library</b></a></p>
 
 <!-- ═════════════ SKILLS & TOOLKIT ═════════════ -->
 ## ✦ Skills & toolkit
