@@ -137,6 +137,7 @@ h2 em{font-family:Georgia,serif;font-weight:400;color:var(--lime);text-transform
 .arow mark{background:linear-gradient(transparent 55%,rgba(200,255,74,.45) 55%);color:#fff;padding:0 2px}
 .arow strong{color:#fff}
 .hero-cta{display:flex;gap:14px;margin-top:28px;flex-wrap:wrap;align-items:center}
+.hi .click-pill{--c:var(--lime);color:var(--ink)}
 .click-pill.solid{background:var(--lime);border-color:var(--lime);color:#0b0c0b}
 .click-pill.solid em{color:#0b0c0b}
 .click-pill.solid:hover{background:#fff;border-color:#fff;box-shadow:5px 5px 0 var(--lime)}
