@@ -169,6 +169,7 @@ Search Material Icons, Material Symbols and original SVGs, compare styles and do
 
 | | Credential | Issuer | Issued | |
 |:-:|:--|:--|:--|:--|
+| 🟥 | **Certified Red Team Analyst (CRTA)** | CyberWarFare Labs | Dec 2026 | `CRTA-6b152a29c931387107c4c70a` |
 | 🟦 | **Certified Blue Team Fundamentals (BTF)** | CyberWarFare Labs | Nov 2026 | `BTF-6b0a5d9748939fd2c6c0017b` |
 | 🟩 | **Certified Cyber Security Analyst (C3SA)** | CyberWarFare Labs | Nov 2026 | `C3SA-6b0a652fdfe42933ae7378cc` |
 | 🟨 | **Certified Cloud Security Fundamentals (CSF)** | CyberWarFare Labs | Nov 2026 | `CSF-6b0a6c0fdfe42933ae738269` |
