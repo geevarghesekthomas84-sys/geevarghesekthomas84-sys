@@ -187,6 +187,7 @@ Learn 64 boards and hardware tools in interactive 3D — every chip, connector a
 
 | | Credential | Issuer | Issued | |
 |:-:|:--|:--|:--|:--|
+| 🩷 | **Teach Teens Computing: Cybersecurity** | Raspberry Pi Foundation | Dec 2026 | [certificate ↗](https://itgg.space/certs/raspberry-pi-teach-teens-cybersecurity.pdf) |
 | 🟥 | **Certified Red Team Analyst (CRTA)** | CyberWarFare Labs | Dec 2026 | [`CRTA-6b152a29c931387107c4c70a` ↗](https://labs.cyberwarfare.live/credential/achievement/6b152a29c931387107c4c70a) |
 | 🟦 | **Certified Blue Team Fundamentals (BTF)** | CyberWarFare Labs | Nov 2026 | [`BTF-6b0a5d9748939fd2c6c0017b` ↗](https://labs.cyberwarfare.live/credential/achievement/6b0a5d9748939fd2c6c0017b) |
 | 🟩 | **Certified Cyber Security Analyst (C3SA)** | CyberWarFare Labs | Nov 2026 | [`C3SA-6b0a652fdfe42933ae7378cc` ↗](https://labs.cyberwarfare.live/credential/achievement/6b0a652fdfe42933ae7378cc) |
