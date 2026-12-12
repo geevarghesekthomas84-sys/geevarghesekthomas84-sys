@@ -254,6 +254,9 @@ h2 em{font-family:Georgia,serif;font-weight:400;color:var(--lime);text-transform
 .scrib{position:absolute;inset:-12% -14%;width:128%;height:124%;fill:none;stroke:var(--c);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;z-index:0;pointer-events:none;transition:transform .5s ease}
 .scrib path{vector-effect:non-scaling-stroke}
 .frame{position:relative;z-index:2;width:86%;margin:0;background:#e8e6e0;padding:12px 12px 0;transform:rotate(-2.5deg);box-shadow:0 24px 54px rgba(0,0,0,.55);transition:transform .4s ease}
+.frame .shot{position:relative;aspect-ratio:16/10;overflow:hidden;background:#070908;border:1px solid #1d241f;border-radius:2px}
+.frame .shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .6s ease}
+.proj:hover .frame .shot img{transform:scale(1.04)}
 .frame .vis-win{width:100%;background:#070908;border:1px solid #1d241f;border-radius:2px;box-shadow:none;transform:none}
 .vis-win .bar{display:flex;gap:6px;padding:11px 14px;border-bottom:1px solid #1d241f}
 .vis-win .bar i{width:9px;height:9px;border-radius:50%;background:#2a322c}

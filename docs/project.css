@@ -47,6 +47,9 @@ h1{font:900 clamp(30px,6.6vw,100px)/.98 var(--display);text-transform:uppercase;
 .vis{position:sticky;top:110px;min-height:420px;display:grid;place-items:center}
 .vis-bg{position:absolute;inset:6% 2%;background:var(--c);transform:rotate(4deg);border-radius:4px;overflow:hidden}
 .vis-bg::after{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(0,0,0,.28) 1.6px,transparent 1.8px);background-size:11px 11px}
+.vis .shot{position:relative;width:86%;aspect-ratio:16/10;overflow:hidden;border:2px solid #0b0c0b;border-radius:6px;transform:rotate(-2.5deg);box-shadow:10px 10px 0 rgba(0,0,0,.6);background:#070908;transition:transform .4s ease}
+.vis .shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center}
+.vis:hover .shot{transform:rotate(-1deg) translateY(-4px)}
 .vis-win{position:relative;width:82%;background:#070908;border:2px solid #0b0c0b;border-radius:6px;transform:rotate(-2.5deg);box-shadow:10px 10px 0 rgba(0,0,0,.6)}
 .vis-win .bar{display:flex;align-items:center;gap:6px;padding:11px 14px;border-bottom:1px solid #1d241f;font:11px 'DM Mono',monospace;color:#526058}
 .vis-win .bar i{width:9px;height:9px;border-radius:50%;background:#2a322c}
