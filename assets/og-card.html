@@ -1,0 +1,37 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=DM+Mono:wght@500&family=Unbounded:wght@700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1200px;height:630px;background:#0b0c0b;color:#f2f4f1;overflow:hidden;position:relative;font-family:Unbounded,sans-serif}
+.dots{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1.4px,transparent 1.6px);background-size:24px 24px}
+.glow{position:absolute;right:-120px;top:-80px;width:760px;height:760px;border-radius:50%;background:radial-gradient(circle,rgba(200,255,74,.16),transparent 62%)}
+.portrait{position:absolute;right:-30px;bottom:-40px;height:690px;opacity:.95;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 30%);mask-image:linear-gradient(90deg,transparent 0,#000 30%)}
+.left{position:absolute;left:64px;top:56px;width:760px}
+.brand{display:flex;align-items:center;gap:16px}
+.tile{width:70px;height:70px;border-radius:16px;background:#0b0c0b;border:3px solid #c8ff4a;box-shadow:5px 5px 0 #c8ff4a;display:grid;place-items:center;transform:rotate(-6deg)}
+.tile img{width:44px}
+.brand span{font:900 15px/1.2 Unbounded;letter-spacing:.08em;text-transform:uppercase}
+.status{margin-left:auto;font:500 14px 'DM Mono';letter-spacing:.12em;text-transform:uppercase;border:2px solid #3a403c;border-radius:999px;padding:9px 16px;display:flex;align-items:center;gap:10px}
+.status i{width:10px;height:10px;border-radius:50%;background:#c8ff4a}
+h1{margin-top:58px;font:900 108px/.9 Unbounded;letter-spacing:-.05em;text-transform:uppercase}
+h1 .o{display:block;color:#0b0c0b;-webkit-text-stroke:4px #fff;paint-order:stroke fill;transform:skewX(-12deg);transform-origin:left;margin-left:6px}
+.ring{position:absolute;left:-30px;top:176px;width:790px;height:226px;border:3px solid #c8ff4a;border-radius:50%;transform:rotate(-6deg)}
+.sub{margin-top:56px;font:700 19px Unbounded;letter-spacing:.14em;text-transform:uppercase}
+.sub b{color:#ff2e63;margin:0 .5em}
+.sig{margin-top:18px;font:700 48px Caveat;color:#c8ff4a;transform:rotate(-3deg);transform-origin:left}
+.url{position:absolute;left:64px;bottom:44px;display:flex;align-items:center;gap:14px;font:900 22px Unbounded;letter-spacing:-.01em}
+.url em{font:500 14px 'DM Mono';font-style:normal;color:#0b0c0b;background:#c8ff4a;border-radius:999px;padding:8px 14px;letter-spacing:.08em}
+.burst{position:absolute;right:56px;top:48px;width:110px;fill:#ff2e63}
+</style></head><body>
+<div class="dots"></div><div class="glow"></div>
+<img class="portrait" src="../docs/hero-portrait.webp" alt="">
+<svg class="burst" viewBox="0 0 100 100"><polygon points="98.0,50.0 79.2,56.7 93.2,70.8 73.5,68.7 79.9,87.5 62.3,78.4 56.7,98.0 46.4,80.4 35.4,92.1 31.8,72.7 12.9,76.1 20.8,59.7 2.0,50.0 20.8,40.3 12.9,23.9 31.8,27.3 35.4,7.9 46.4,19.6 56.7,2.0 62.3,21.6 79.9,12.5 73.5,31.3 93.2,29.2 79.2,43.3"/></svg>
+<div class="left">
+  <div class="brand"><span class="tile"><img src="../docs/logo.svg" alt=""></span><span>Geevarghese<br>K Thomas</span></div>
+  <div class="ring"></div>
+  <h1>Cyber<span class="o">Security</span></h1>
+  <p class="sub">Red team ops<b>•</b>AI offense<b>•</b>Builder</p>
+  <p class="sig">13 projects · 8 certs · RedPilot</p>
+</div>
+<div class="url">itgg.space <em>PORTFOLIO</em></div>
+</body></html>

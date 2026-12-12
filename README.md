@@ -56,9 +56,9 @@
 <tr>
 <td colspan="2" valign="top">
 
-### `01` 🎯 [RedPilot](https://github.com/geevarghesekthomas84-sys/redpilot) &nbsp;<sub>★ FLAGSHIP</sub>
+### `01` 🎯 [RedPilot](https://redpilot.itgg.space) &nbsp;<sub>★ FLAGSHIP</sub>
 Point it at a target and it runs the engagement — the AI plans recon, RedPilot runs the tools on your box, and you get findings plus a written assessment. **Discovery → validation → remediation → report**, drivable from **CLI · HTTP API · MCP · dashboard**.
-<br><img src="https://img.shields.io/badge/Python-0b0c0b?style=flat-square&logo=python&logoColor=c8ff4a"/> <img src="https://img.shields.io/badge/Red_Team-ff2e63?style=flat-square"/> <a href="https://itgg.space/projects/redpilot.html"><img src="https://img.shields.io/badge/more_about_this_project_→-c8ff4a?style=flat-square&labelColor=0b0c0b"/></a>
+<br><img src="https://img.shields.io/badge/Python-0b0c0b?style=flat-square&logo=python&logoColor=c8ff4a"/> <img src="https://img.shields.io/badge/Red_Team-ff2e63?style=flat-square"/> <a href="https://itgg.space/projects/redpilot.html"><img src="https://img.shields.io/badge/more_about_this_project_→-c8ff4a?style=flat-square&labelColor=0b0c0b"/></a> <a href="https://redpilot.itgg.space"><img src="https://img.shields.io/badge/live_site_↗-c8ff4a?style=flat-square&labelColor=0b0c0b"/></a>
 
 </td>
 </tr>
