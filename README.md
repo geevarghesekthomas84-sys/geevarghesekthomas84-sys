@@ -160,9 +160,18 @@ Learn 64 boards and hardware tools in interactive 3D — every chip, connector a
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### `14` 🚁 [Airframe](https://airframe.itgg.space)
+Take six kinds of drone apart in interactive 3D: hover any part to see what it does, explode the model and follow the wiring. Then step through 15 proposed ESP32 builds and browse 211 boards that could fly one.
+<br><img src="https://img.shields.io/badge/Three.js-0b0c0b?style=flat-square&logo=threedotjs&logoColor=c8ff4a"/> <img src="https://img.shields.io/badge/Simulator-33c3e3?style=flat-square"/> <a href="https://airframe.itgg.space"><img src="https://img.shields.io/badge/live_demo_↗-c8ff4a?style=flat-square&labelColor=0b0c0b"/></a>
+
+</td>
+</tr>
 </table>
 
-<p align="center"><a href="https://itgg.space/library.html"><b>→ see all 24 projects in the library</b></a></p>
+<p align="center"><a href="https://itgg.space/library.html"><b>→ see all 25 projects in the library</b></a></p>
 
 <!-- ═════════════ SKILLS & TOOLKIT ═════════════ -->
 ## ✦ Skills & toolkit
