@@ -54,6 +54,12 @@
 .arr{display:flex;gap:8px}
 .arr button{width:52px;height:46px;border:2px solid var(--bone);background:none;color:var(--bone);font:700 22px/1 Archivo,Arial,sans-serif;cursor:pointer}
 .arr button:hover{background:var(--red);border-color:var(--red);color:var(--ink)}
+.arr .au{position:relative;width:auto;padding:0 18px 0 14px;display:flex;align-items:center;gap:9px;font-size:18px;overflow:hidden}
+.au svg{width:17px;height:17px;fill:currentColor}.au .pa{display:none}
+.au[aria-pressed=true] .pa{display:block}.au[aria-pressed=true] .pl{display:none}
+.au[aria-pressed=true]{border-color:var(--red)}
+.au::after{content:'';position:absolute;left:0;bottom:0;width:100%;height:4px;background:var(--red);transform:scaleX(var(--p,0));transform-origin:left;transition:transform .12s linear}
+.arr .au:hover::after{background:var(--ink)}
 .idx{display:flex;flex-wrap:wrap;gap:0 clamp(18px,2.4cqw,38px)}
 .idx button{border:0;background:none;color:#a8a39d;cursor:pointer;min-height:48px;font:800 clamp(27px,3cqw,46px)/1 var(--cond);font-stretch:62%;letter-spacing:-.015em;text-transform:lowercase;transition:color .15s}
 .idx button:hover{color:#fff}.idx button[aria-current=true]{color:var(--red)}
