@@ -4,7 +4,7 @@
 <a href="https://itgg.space"><img width="100%" alt="Geevarghese K Thomas — Cyber Security · Red team ops, AI-driven offensive security, builder" src="https://raw.githubusercontent.com/geevarghesekthomas84-sys/geevarghesekthomas84-sys/main/assets/hero.svg" /></a>
 
 <a href="https://itgg.space"><img src="https://img.shields.io/badge/PORTFOLIO-itgg.space-c8ff4a?style=for-the-badge&labelColor=0b0c0b" alt="Portfolio: itgg.space"/></a>
-<a href="https://itgg.space/library.html"><img src="https://img.shields.io/badge/LIBRARY-24_projects-c8ff4a?style=for-the-badge&labelColor=0b0c0b" alt="Project library"/></a>
+<a href="https://itgg.space/library.html"><img src="https://img.shields.io/badge/LIBRARY-28_projects-c8ff4a?style=for-the-badge&labelColor=0b0c0b" alt="Project library"/></a>
 <a href="https://pypi.org/project/redpilot/"><img src="https://img.shields.io/pypi/v/redpilot?style=for-the-badge&label=REDPILOT&labelColor=0b0c0b&color=ff2e63" alt="RedPilot on PyPI"/></a>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=3200&pause=900&color=C8FF4A&center=true&vCenter=true&width=640&height=44&lines=%24+whoami+%E2%86%92+geevarghese+k+thomas+(gg);Red+team+ops+%C2%B7+APT+simulation;AI-orchestrated+offensive+security;I+don't+break+things.+I+find+ways+in." alt="Typing intro" />
@@ -169,9 +169,18 @@ Take six kinds of drone apart in interactive 3D: hover any part to see what it d
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### `15` 🕷️ [GG Suite](https://github.com/geevarghesekthomas84-sys/gg-suite-ai)
+Free, open-source web security testing suite on the ZAP engine — intercepting proxy, crawl-and-audit scans that stay logged in, Repeater, Intruder, Sequencer, Collaborator and a full logger, plus an AI assistant and an MCP server for coding agents. One download for Linux, macOS or Windows.
+<br><img src="https://img.shields.io/badge/Java-0b0c0b?style=flat-square&logo=openjdk&logoColor=c8ff4a"/> <img src="https://img.shields.io/badge/Red_Team-ff3d7f?style=flat-square"/> <a href="https://github.com/geevarghesekthomas84-sys/gg-suite-ai/releases/latest"><img src="https://img.shields.io/badge/download_↗-c8ff4a?style=flat-square&labelColor=0b0c0b"/></a>
+
+</td>
+</tr>
 </table>
 
-<p align="center"><a href="https://itgg.space/library.html"><b>→ see all 25 projects in the library</b></a></p>
+<p align="center"><a href="https://itgg.space/library.html"><b>→ see all 28 projects in the library</b></a></p>
 
 <!-- ═════════════ SKILLS & TOOLKIT ═════════════ -->
 ## ✦ Skills & toolkit
