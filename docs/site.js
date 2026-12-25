@@ -67,8 +67,8 @@
       });
     };
     w.classList.add('live');
-    /* auto: next book every 5s, on hold while off screen, hovered or focused */
-    var au=w.querySelector('.au'),live=w.querySelector('.infos'),stage=w.querySelector('.stage'),run=false,seen=false,hold=false,t=0,T=5000;
+    /* auto: next book every 2.8s, on hold while off screen, hovered or focused */
+    var au=w.querySelector('.au'),live=w.querySelector('.infos'),stage=w.querySelector('.stage'),run=false,seen=false,hold=false,t=0,T=2800;
     var auto=function(v){run=v;t=0;au.setAttribute('aria-pressed',v);au.style.setProperty('--p',0);live.setAttribute('aria-live',v?'off':'polite')};
     au.addEventListener('click',function(){auto(!run)});
     stage.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse')hold=true});
