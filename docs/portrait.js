@@ -28,7 +28,7 @@
   let s=1,raf=0,start=null;
 
   function size(){
-    const w=Math.min(box.clientWidth||520,window.innerWidth<=760?300:520),dpr=window.devicePixelRatio||1;
+    const w=(box.clientWidth||500),dpr=window.devicePixelRatio||1;
     s=w/(P.cols*P.sp);
     const h=P.rows*P.sp*s;
     cv.style.width=w+'px';cv.style.height=h+'px';
@@ -69,7 +69,9 @@
   window.addEventListener('resize',()=>{size();draw(raf?0.6:2)});
   let started=false;
   function go(){if(started)return;started=true;play()}
-  if(document.body.classList.contains('ready'))go();
-  else{document.addEventListener('intro-done',go,{once:true});setTimeout(go,9000)}
+  if('IntersectionObserver' in window){
+    const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disconnect();go()}},{threshold:.35});
+    io.observe(box);
+  }else go();
   cv.addEventListener('click',play);
 })();
