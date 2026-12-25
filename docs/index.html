@@ -22,7 +22,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Bricolage+Grotesque:opsz,wght@12..96,700..800&family=Instrument+Serif&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="site.css?v=4" />
+  <link rel="stylesheet" href="site.css?v=5" />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=DM+Mono:wght@500&family=Manrope:wght@400;700&family=Unbounded:wght@800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="about.css?v=1">
   <link rel="stylesheet" href="/menu.css?v=7" />
   <script type="application/ld+json">
   {
@@ -82,21 +84,30 @@
 
     <div class="strip" aria-hidden="true"><div><img src="art/gg-tag.svg" alt="" width="170" height="70"><img src="art/gg-tag.svg" alt="" width="170" height="70"><img src="art/gg-tag.svg" alt="" width="170" height="70"><img src="art/gg-tag.svg" alt="" width="170" height="70"><img src="art/gg-tag.svg" alt="" width="170" height="70"><img src="art/gg-tag.svg" alt="" width="170" height="70"><img src="art/gg-tag.svg" alt="" width="170" height="70"><img src="art/gg-tag.svg" alt="" width="170" height="70"><img src="art/gg-tag.svg" alt="" width="170" height="70"><img src="art/gg-tag.svg" alt="" width="170" height="70"><img src="art/gg-tag.svg" alt="" width="170" height="70"><img src="art/gg-tag.svg" alt="" width="170" height="70"><img src="art/gg-tag.svg" alt="" width="170" height="70"><img src="art/gg-tag.svg" alt="" width="170" height="70"><img src="art/gg-tag.svg" alt="" width="170" height="70"><img src="art/gg-tag.svg" alt="" width="170" height="70"><img src="art/gg-tag.svg" alt="" width="170" height="70"><img src="art/gg-tag.svg" alt="" width="170" height="70"><img src="art/gg-tag.svg" alt="" width="170" height="70"><img src="art/gg-tag.svg" alt="" width="170" height="70"><img src="art/gg-tag.svg" alt="" width="170" height="70"><img src="art/gg-tag.svg" alt="" width="170" height="70"><img src="art/gg-tag.svg" alt="" width="170" height="70"><img src="art/gg-tag.svg" alt="" width="170" height="70"></div></div>
 
-    <section id="about" class="red about">
-      <svg class="hud" viewBox="0 0 1440 800" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120H70L110 80H560L600 40H1440M1440 762H1010L970 722H720M0 470H40L80 510V800"/></svg>
-      <div class="figure">
-        <figure class="photo">
+    <section id="about" class="hi">
+      <div class="hi-grid">
+        <figure class="polaroid">
           <div class="hero-portrait"><img src="hero-portrait.webp" alt="Geevarghese K Thomas, halftone dot portrait" width="750" height="981"></div>
-          <figcaption><span>GG, red team operator</span><b>2026</b></figcaption>
+          <figcaption><span>GG · RED TEAM OPERATOR</span><b>2026</b></figcaption>
           <span class="tape t1"></span><span class="tape t2"></span>
+          <svg class="doodle flame" viewBox="0 0 100 110" aria-hidden="true"><path d="M30 100 C6 72 34 58 26 28 C48 44 60 64 50 80 C66 72 70 54 62 40 C90 62 92 92 60 104 C48 108 38 106 30 100Z"/></svg>
+          <svg class="doodle smile" viewBox="0 0 80 60" aria-hidden="true"><path d="M8 10 l10 10 M18 10 l-10 10 M42 10 l10 10 M52 10 l-10 10 M12 38 q24 22 48 0"/></svg>
+          <svg class="burst b1" viewBox="0 0 100 100" aria-hidden="true"><polygon points="98.0,50.0 79.2,56.7 93.2,70.8 73.5,68.7 79.9,87.5 63.0,77.0 60.7,96.8 50.0,80.0 39.3,96.8 37.0,77.0 20.1,87.5 26.5,68.7 6.8,70.8 20.8,56.7 2.0,50.0 20.8,43.3 6.8,29.2 26.5,31.3 20.1,12.5 37.0,23.0 39.3,3.2 50.0,20.0 60.7,3.2 63.0,23.0 79.9,12.5 73.5,31.3 93.2,29.2 79.2,43.3"/></svg>
         </figure>
-      </div>
-      <div class="about-t">
-        <h2>i break in<br>+build tools</h2>
-        <p class="chip">Creator of <b>RedPilot</b> and <b>Gria-AI</b></p>
-        <p>I’m GG, an offensive security researcher. I work on APT simulation, exploit development and evasion, and I build AI-orchestrated tooling for red team operations.</p>
-        <p>I also make on-device AI for Android, and zero-dependency tools that ship as a single file.</p>
-        <div class="gos"><a class="go" href="#work">See the work</a><a class="go alt" href="#contact">Get in touch</a></div>
+        <div class="hi-text">
+          <p class="hello">Hello,</p>
+          <h2 class="hi-name">I'm <span class="ring-wrap">GG.<svg viewBox="0 0 200 110" preserveAspectRatio="none" aria-hidden="true"><ellipse cx="100" cy="56" rx="96" ry="46" transform="rotate(-6 100 56)"/></svg></span></h2>
+          <p class="fullname">Geevarghese K Thomas</p>
+          <div class="bubble"><p>I break into systems <em>so the bad guys can't</em> — then build the tools that make it faster.</p></div>
+          <div class="about-rows">
+            <div class="arow"><b>01</b><div><h6>Who I am</h6><p>Offensive security researcher specializing in <mark>APT simulation</mark>, <mark>exploit development</mark> and evasion. I architect enterprise-grade security tooling and push AI-orchestrated offensive operations.</p></div></div>
+            <div class="arow"><b>02</b><div><h6>What I make</h6><p>Red team ops, <mark>Android on-device AI</mark> and zero-dependency tools that ship as single files. Creator of <strong>RedPilot</strong> and <strong>Gria-AI</strong>.</p></div></div>
+          </div>
+          <div class="hero-cta">
+            <a class="click-pill solid" href="#work">view my work <em>*click*</em><svg class="hand" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2.8c-.9 0-1.6.7-1.6 1.6v8l-1.3-1.1c-.7-.6-1.6-.5-2.1.1-.5.7-.4 1.5.2 2l4.4 4.6c1 1 2.2 1.6 3.6 1.6h3.4c2.5 0 4.5-2 4.5-4.5V10.5c0-.9-.7-1.6-1.6-1.6s-1.6.7-1.6 1.6V9.6c0-.9-.7-1.6-1.6-1.6s-1.6.7-1.6 1.6V8.6c0-.9-.7-1.6-1.6-1.6-.4 0-.8.1-1.1.4V4.4c0-.9-.7-1.6-1.6-1.6z"/></svg></a>
+            <a class="click-pill" href="#contact">get in touch</a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -165,7 +176,7 @@ Wazuh · Splunk · ELK</pre></div><div class="feat-t"><h3>Insider Threat SOC Lab
     </section>
   </main>
   <footer><span>© 2026 Geevarghese K Thomas</span><a href="#top">Back to top</a></footer>
-  <script src="site.js?v=2"></script>
+  <script src="site.js?v=3"></script>
   <script src="portrait-data.js?v=1" defer></script>
   <script src="portrait.js?v=3" defer></script>
   <script src="/menu.js?v=5" defer></script>
