@@ -38,8 +38,8 @@
   }
   lay();addEventListener('resize',lay);if(document.fonts)document.fonts.ready.then(lay);
   if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.25});
-    document.querySelectorAll('.hi,.zine,.contact').forEach(function(el){el.classList.add('wait');io.observe(el)});
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+    document.querySelectorAll('.hi,.sheet,.zine,.contact').forEach(function(el){el.classList.add('wait');io.observe(el)});
   }
 
   /* gadgets drift a little with the pointer */
