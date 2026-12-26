@@ -22,7 +22,7 @@
   ov.setAttribute('role','dialog');ov.setAttribute('aria-modal','true');ov.setAttribute('aria-label','Menu');
 
   var top=document.createElement('div');top.className='mm-top';
-  var brand=document.createElement('a');brand.className='mm-brand';brand.href='/';brand.innerHTML='<img class="mark" src="/logo.svg" alt=""><span class="lock">Geevarghese<br>K Thomas</span>';
+  var brand=document.createElement('a');brand.className='mm-brand';brand.href='/';brand.innerHTML='<span class="mark"><svg viewBox="0 0 72 62" width="36" height="31" fill="none" stroke-width="8" aria-hidden="true"><g class="g1-m"><path class="g1" pathLength="1" stroke="#fff" d="M42 14 L42 8 L36 4 L14 4 L6 12 L6 36 L14 44 L36 44 L42 38 L42 26 L26 26"/></g><g class="g2"><path class="gc" transform="translate(22 12)" d="M13 0L37 0L46 9L46 39L37 48L13 48L2 39L2 9Z"/><path class="gr" pathLength="1" transform="translate(22 12)" stroke="#eb2820" d="M42 14 L42 8 L36 4 L14 4 L6 12 L6 36 L14 44 L36 44 L42 38 L42 26 L26 26"/></g></svg></span><span class="lock">Geevarghese<br>K Thomas</span>';
   var close=document.createElement('button');close.className='mm-close';close.type='button';close.setAttribute('aria-label','Close menu');close.innerHTML='<span></span><span></span>';
   top.appendChild(brand);top.appendChild(close);
 

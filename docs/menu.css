@@ -91,3 +91,29 @@ body .nav .menu-btn{background:#171717}
 .mm-hand{transform:none}
 .mm-foot div a{border-radius:0;font-size:15px;letter-spacing:0;text-transform:none}
 @media(max-width:760px){body .nav{height:72px}}
+
+/* the GG logo: inline so that its parts can move */
+.mark svg{display:block;height:100%;width:auto;overflow:visible}.mark .gc{fill:#171717;stroke:#171717}
+body .nav .brand .mark{position:relative;overflow:hidden}
+.brand:hover .gc{fill:#000;stroke:#000}
+@media(prefers-reduced-motion:no-preference){
+/* the frame runs round, then the white G is drawn, then the red one hooks into it */
+.mark .g1,.mark .gr{animation:gg-draw .5s .3s cubic-bezier(.5,.1,.3,1) backwards}.mark .gr{animation-delay:.7s}
+.mark .gc{animation:gg-cut .12s .68s backwards}
+@keyframes gg-draw{from{stroke-dasharray:1 1;stroke-dashoffset:1}to{stroke-dasharray:1 1;stroke-dashoffset:0}}@keyframes gg-cut{from{opacity:0}}
+.nav .mark{animation:gg-frame .7s linear backwards}
+@keyframes gg-frame{0%,25%,50%,75%,99.9%{border-color:transparent;background-image:linear-gradient(#eb2820,#eb2820),linear-gradient(#eb2820,#eb2820),linear-gradient(#eb2820,#eb2820),linear-gradient(#eb2820,#eb2820);background-repeat:no-repeat;background-origin:border-box;background-clip:border-box;background-position:0 0,100% 0,100% 100%,0 100%}
+0%{background-size:0 2px,2px 0,0 2px,2px 0}25%{background-size:100% 2px,2px 0,0 2px,2px 0}50%{background-size:100% 2px,2px 100%,0 2px,2px 0}75%{background-size:100% 2px,2px 100%,100% 2px,2px 0}99.9%{background-size:100% 2px,2px 100%,100% 2px,2px 100%}}
+/* every 8 s a light runs over it */
+.nav .mark::after{content:'';position:absolute;inset:-20% 0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.55) 50%,transparent 65%);transform:translateX(-120%);animation:gg-light 8s 2.5s infinite;pointer-events:none}
+@keyframes gg-light{0%{transform:translateX(-120%)}11%,to{transform:translateX(120%)}}
+/* pointer on it: the two let go of each other and snap back */
+.brand:hover .mark svg,.brand:focus-visible .mark svg,.mm-brand:hover .mark svg{animation:gg-pop .6s cubic-bezier(.3,0,.2,1)}
+.brand:hover .g1-m,.brand:focus-visible .g1-m,.mm-brand:hover .g1-m{animation:gg-a .6s cubic-bezier(.3,0,.2,1)}
+.brand:hover .g2,.brand:focus-visible .g2,.mm-brand:hover .g2{animation:gg-b .6s cubic-bezier(.3,0,.2,1)}
+@keyframes gg-a{40%{transform:translate(-9px,-7px)}70%{transform:translate(3px,2px)}85%{transform:translate(-1px,-1px)}}
+@keyframes gg-b{40%{transform:translate(9px,7px)}70%{transform:translate(-3px,-2px)}85%{transform:translate(1px,1px)}}
+@keyframes gg-pop{40%{transform:scale(.86)}70%{transform:scale(1.06)}}
+/* homepage: wait until the intro is over */
+.intro body:not(.ready) .mark,.intro body:not(.ready) .mark *{animation-play-state:paused}
+}
