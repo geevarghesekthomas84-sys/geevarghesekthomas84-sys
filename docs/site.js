@@ -5,12 +5,40 @@
   var pre=document.getElementById('preloader'),seen=false;
   try{seen=sessionStorage.getItem('introSeen')==='1'}catch(e){}
   function ready(){
-    if(document.body.classList.contains('ready'))return;
-    document.body.classList.add('ready');if(pre)pre.classList.add('done');
+    document.body.classList.add('ready');if(pre)pre.classList.add('done');document.documentElement.classList.remove('intro');
     try{sessionStorage.setItem('introSeen','1')}catch(e){}
   }
-  if(!pre||seen||calm){if(pre)pre.style.display='none';requestAnimationFrame(ready)}
-  else{setTimeout(ready,1700);pre.querySelector('.pre-skip').addEventListener('click',ready)}
+  if(!pre||seen||calm){if(pre)pre.classList.add('done');requestAnimationFrame(ready)}
+  else intro();
+  /* the logo changes material on every cut, then the camera flies through it */
+  function intro(){
+    var cuts=[].slice.call(pre.querySelectorAll('.ic')),hole=pre.querySelector('.in-hole path'),t0=performance.now(),over=false;
+    var end=function(){over=true;ready()};
+    pre.querySelector('.pre-skip').addEventListener('click',end);
+    var load=[].slice.call(pre.querySelectorAll('img')).map(function(m){m.src=m.dataset.src;return m.decode?m.decode().then(function(){m.ok=true},function(){}):Promise.resolve()});
+    setTimeout(function(){if(!over)end()},8000);
+    var late=new Promise(function(r){setTimeout(r,2200)});
+    Promise.race([Promise.all(load),late]).then(function(){
+      cuts=cuts.filter(function(c,i){var m=c.querySelector('img');return !m||m.ok||!i});
+      setTimeout(function(){
+        if(over)return;var i=0;if(cuts[0].querySelector('img').ok)cuts[0].classList.add('inked');
+        var next=function(){if(over)return;cuts[i].classList.remove('on');i++;if(i<cuts.length){cuts[i].classList.add('on');setTimeout(next,300)}else fly()};
+        setTimeout(next,360);
+      },Math.max(0,480-(performance.now()-t0)));
+    });
+    function fly(){
+      var W=innerWidth,H=innerHeight,k=Math.min(W*.8,H*.92)/83.2,s=performance.now(),HOLD=240,DUR=720;
+      /* zoom centre: the upright of the front G, so the opening swallows the screen */
+      var fx=-7,fy=6;
+      var put=function(z,p){var q=k*z,cx=W/2+fx*k*(1-p),cy=H/2+fy*k*(1-p);hole.setAttribute('transform','translate('+(cx-fx*q)+' '+(cy-fy*q)+') scale('+q+')')};
+      put(1,0);pre.classList.add('hole');
+      var go=function(now){if(over)return;var u=Math.min(1,Math.max(0,(now-s-HOLD)/DUR)),e=u*u*u;
+        put(Math.pow(260,e),e);
+        if(u>.5)document.body.classList.add('ready');
+        if(u<1)requestAnimationFrame(go);else end()};
+      requestAnimationFrame(go);
+    }
+  }
 
   /* cable: points are fractions of the section, drawn in real pixels */
   var wide=[[.235,.30],[.30,.50],[.24,.68],[.285,.81],[.33,.75],[.295,.67],[.265,.78],[.40,.91],[.60,.80],[.70,.60],[.71,.36],[.80,.30],[.86,.46],[.84,.62]],
