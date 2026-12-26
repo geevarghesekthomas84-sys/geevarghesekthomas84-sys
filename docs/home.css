@@ -1,0 +1,80 @@
+/* movement on the homepage. Only for visitors who have not asked for less motion; the page without this file looks the same, standing still */
+@media(prefers-reduced-motion:no-preference){
+
+/* hero: the guide lines draw themselves, the two words rise out of them, the name tag is slapped on */
+:is(.anim:not(.intro) body,.intro .ready) .g[class*=h]{animation:hx .7s cubic-bezier(.3,.7,.1,1) backwards}
+:is(.anim:not(.intro) body,.intro .ready) .g[class*=v]{animation:hy .7s .1s cubic-bezier(.3,.7,.1,1) backwards}
+:is(.anim:not(.intro) body,.intro .ready) .hero h1 span{animation:rise .85s .3s cubic-bezier(.2,.85,.25,1) backwards}
+:is(.anim:not(.intro) body,.intro .ready) .hero h1 span+span{animation-delay:.42s}
+:is(.anim:not(.intro) body,.intro .ready) .lab{animation:show .5s 1s backwards}
+:is(.anim:not(.intro) body,.intro .ready) .nametag{animation:slap .4s 1.05s cubic-bezier(.3,1.5,.5,1) backwards}
+:is(.anim:not(.intro) body,.intro .ready) .hero-line{animation:up .7s 1.15s cubic-bezier(.2,.8,.3,1) backwards}
+@keyframes hx{from{scale:0 1}}@keyframes hy{from{scale:1 0}}
+@keyframes rise{from{transform:translateY(100%);clip-path:inset(0 -5% 100%)}to{clip-path:inset(-10% -5% -30%)}}
+@keyframes show{from{opacity:0}}@keyframes slap{from{scale:2;rotate:14deg;opacity:0}}@keyframes up{from{translate:0 24px;opacity:0}}
+
+/* the gadgets part when you scroll on (--sy, home.js) */
+.hero{--sy:0}.cable{opacity:calc(1 - var(--sy)*2.4)}.obj{translate:calc(var(--sy)*var(--ox,0vw)) calc(var(--sy)*var(--oy,0vh))}
+.o-handheld{--ox:-14vw;--oy:-26vh}.o-keyboard{--ox:20vw;--oy:-22vh}.o-drone{--ox:-30vw;--oy:2vh}.o-board{--ox:24vw;--oy:12vh}.o-lock{--oy:26vh}
+.lockup,.hero-line{translate:0 calc(var(--sy)*12vh)}
+
+/* drone: it flies in, lands, the propellers run out; every 14 s it lifts off again. 13 whole turns, so it always stops as drawn */
+.pp{position:absolute;width:35.833%;aspect-ratio:1;margin:-17.917% 0 0 -17.917%;transform:scaleY(.9613);pointer-events:none}
+.pp i,.pp i::after{position:absolute;inset:0;background:url(art/drone-props.webp) var(--c,0%) 0/500% 100%}.pp i::after{content:'';background-position:100% 0;opacity:0}
+.pp:nth-of-type(1){left:60.433%;top:23.089%}.pp:nth-of-type(2){left:23.32%;top:38.537%;--c:25%}.pp:nth-of-type(3){left:38.897%;top:74.194%;--c:50%}.pp:nth-of-type(4){left:77.299%;top:57.373%;--c:75%}
+.ready .pp i{animation:spin 14s -10.4s infinite}.ready .pp:nth-of-type(even) i{animation-name:nips}.ready .pp i::after{animation:blur 14s -10.4s infinite}
+.ready .o-drone .ob{animation:hover 14s -10.4s infinite}
+@keyframes spin{0%,57.143%{rotate:0deg;animation-timing-function:cubic-bezier(.33,0,.67,.33)}67.143%{rotate:761.9deg;animation-timing-function:linear}85.714%{rotate:3591.6deg;animation-timing-function:cubic-bezier(.33,.67,.67,1)}to{rotate:4680deg}}
+@keyframes nips{0%,57.143%{rotate:0deg;animation-timing-function:cubic-bezier(.33,0,.67,.33)}67.143%{rotate:-761.9deg;animation-timing-function:linear}85.714%{rotate:-3591.6deg;animation-timing-function:cubic-bezier(.33,.67,.67,1)}to{rotate:-4680deg}}
+@keyframes blur{0%,60%,95%,to{opacity:0}67%,87%{opacity:1}}
+@keyframes hover{0%,63%,96%,to{translate:0 0;rotate:0deg;scale:1;animation-timing-function:ease-in-out}72%{translate:5% -6%;rotate:5deg;scale:1.07;animation-timing-function:ease-in-out}80%{translate:8% -3%;rotate:2deg;scale:1.08;animation-timing-function:ease-in-out}88%{translate:3% -4%;rotate:-2deg;scale:1.05;animation-timing-function:ease-in-out}}
+
+/* radio: the screen records the signal from left to right, then CAPTURED blinks */
+.wv,.cp{position:absolute;pointer-events:none}
+.wv{left:42.95%;top:32.44%;width:19.46%;height:12.79%;background:url(art/radio-wave.webp) 0 0/100% 100%;clip-path:polygon(100% -20%,200% -20%,200% 120%,161% 120%);animation:wave 7s 1.4s infinite}
+.cp{left:46.98%;top:40.7%;width:11.01%;height:6.63%;background:url(art/radio-text.webp) 0 0/100% 100%;opacity:0;animation:text 7s 1.4s step-end infinite}
+@keyframes wave{0%{clip-path:polygon(-61% -20%,200% -20%,200% 120%,0% 120%);animation-timing-function:steps(34)}38%,to{clip-path:polygon(100% -20%,200% -20%,200% 120%,161% 120%)}}
+@keyframes text{0%{opacity:1}40%{opacity:0}44%{opacity:1}47%{opacity:0}51%{opacity:1}54%,to{opacity:0}}
+/* board: the two lights by the edge; lock: somebody is picking it */
+.led{position:absolute;left:13.7%;top:42%;width:9%;aspect-ratio:1;margin:-4.5%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,120,100,1),rgba(255,40,20,.55) 26%,transparent);mix-blend-mode:screen;pointer-events:none;animation:led 1.6s step-end infinite}
+.l-g{left:13.1%;top:44.5%;background:radial-gradient(closest-side,rgba(190,255,170,1),rgba(60,255,80,.5) 26%,transparent);animation:led .7s .2s step-end infinite}
+@keyframes led{0%{opacity:.9}55%,to{opacity:0}}
+.ready .o-lock .ob{animation:pick 9s 4s infinite}
+@keyframes pick{0%,4.6%,8%,12%,to{rotate:0deg}.8%,2.4%,9%{rotate:1.6deg}1.6%,3.4%,10%{rotate:-1.4deg}}
+.off *{animation-play-state:paused!important}
+
+/* what i do / what i use: .mw waits, .mi has come into view (home.js) */
+.hud.mw,.ct.mw{opacity:0}   /* not clipped: a fully clipped part never counts as in view */
+.hud.mi{animation:line 1.6s cubic-bezier(.4,.1,.2,1) backwards}@keyframes line{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+.mw h2{opacity:0}.mi h2{animation:rise .8s cubic-bezier(.2,.85,.25,1) backwards}
+.mw .focus li,.mi .focus li{border-color:transparent;background:linear-gradient(var(--ink),var(--ink)) 0 0/0 2px no-repeat border-box}
+.mi .focus li{background-size:100% 2px;transition:background-size .8s var(--d) cubic-bezier(.3,.7,.1,1)}
+.mw .focus li:last-child,.mi .focus li:last-child{background:linear-gradient(var(--ink),var(--ink)) 0 0/0 2px no-repeat border-box,linear-gradient(var(--ink),var(--ink)) 0 100%/0 2px no-repeat border-box}.mi .focus li:last-child{background-size:100% 2px,100% 2px}
+.focus li,.keys li,.nums div,.find li{--d:calc(.2s + var(--i,0)*.12s)}
+.mw .focus b,.mw .focus span,.mw .keys li,.mw .nums div{opacity:0}
+.mi .focus b{animation:rise .7s calc(var(--d) + .1s) cubic-bezier(.2,.85,.25,1) backwards}.mi .focus span{animation:up .6s calc(var(--d) + .25s) cubic-bezier(.2,.8,.3,1) backwards}
+.mi .keys li{animation:drop .5s var(--d) cubic-bezier(.3,1.3,.5,1) backwards}.mi .nums div{animation:up .6s calc(var(--d) + .4s) cubic-bezier(.2,.8,.3,1) backwards}
+@keyframes drop{from{translate:0 -60px;opacity:0}}
+/* the keys are typed, one after the other */
+.mi .keys b{animation:type 6s calc(1.3s + var(--i,0)*.17s) infinite}
+@keyframes type{0%,3.6%,to{translate:0 0;box-shadow:0 14px 20px -8px rgba(0,0,0,.45)}1.4%{translate:0 7px;box-shadow:0 4px 7px -4px rgba(0,0,0,.5)}}
+
+/* projects: the red shards burst out from behind the books */
+.shard path{transform-origin:49% 48%;transition:transform .8s cubic-bezier(.2,1.5,.4,1)}.shard path:nth-child(2n){transition-delay:.07s}.shard path:nth-child(3n){transition-delay:.14s}
+.pre .shard path{transform:scale(.12)}
+.ray{transition:scale .6s .25s cubic-bezier(.2,1.6,.4,1);transform-origin:50% 45%}.pre .ray{scale:0}
+.infos{transition:opacity .4s .3s,translate .8s .3s cubic-bezier(.2,.8,.3,1)}@media(min-width:1101px){.pre .infos{opacity:0;translate:40px 0}}
+
+/* certs: CERTS TEN SO FAR is printed line by line */
+.ct.mi{animation:print 1.1s .1s steps(9) backwards}@keyframes print{from{clip-path:inset(0 0 100%)}to{clip-path:inset(0)}}
+
+/* statement and contact: word by word */
+.wd{display:inline-block}
+.zine.wait .wd,.contact.wait .wd{opacity:0}
+.zine.wait.in .wd,.contact.wait.in .wd{opacity:1;animation:rise .8s calc(.15s + var(--i,0)*.09s) cubic-bezier(.2,.85,.25,1) backwards}
+.contact.wait .write,.contact.wait .find li{opacity:0}
+.contact.wait.in .write,.contact.wait.in .find li{opacity:1;animation:up .6s calc(var(--d,0s) + .5s) cubic-bezier(.2,.8,.3,1) backwards}
+/* somebody calls */
+.contact.in .radio{animation:ring 7s 2.2s infinite}
+@keyframes ring{0%,1.6%,3.2%,4.8%,9.6%,11.2%,12.8%{rotate:-1.3deg}.8%,2.4%,4%,8.8%,10.4%,12%{rotate:1.3deg}5.6%,8%,13.6%,to{rotate:0deg}}
+}

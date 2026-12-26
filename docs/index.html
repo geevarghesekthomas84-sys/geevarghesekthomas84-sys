@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Bricolage+Grotesque:opsz,wght@12..96,700..800&family=Instrument+Serif&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="site.css?v=11" />
+  <link rel="stylesheet" href="site.css?v=12" />
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Grenze+Gotisch:wght@800&family=Manrope:wght@500;800&family=Sedgwick+Ave+Display&family=Unbounded:wght@800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="about.css?v=6">
   <link rel="stylesheet" href="books.css?v=2">
@@ -57,6 +57,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Bruno+Ace&family=Orbitron:wght@500;700&family=Tektur:wdth,wght@75,800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="sheet.css?v=1">
   <link rel="stylesheet" href="certs.css?v=1">
+  <link rel="stylesheet" href="home.css?v=1">
 </head>
 <body>
   <a class="skip" href="#about">Skip to content</a>
@@ -79,7 +80,7 @@
   <main id="top">
     <section class="desk hero" aria-label="Introduction">
       <svg class="cable" aria-hidden="true"><path class="c-sh"/><path class="c-body"/><path class="c-hi"/></svg>
-      <a class="obj o-handheld" href="projects/flipper-zero-workshop.html" aria-label="Flipper Zero Workshop"><img src="art/handheld.webp" alt="" width="745" height="860" fetchpriority="high"><span class="otag">Flipper Zero Workshop</span></a><a class="obj o-keyboard" href="projects/cyberforge.html" aria-label="CyberForge"><img src="art/keyboard.webp" alt="" width="1216" height="768" fetchpriority="high"><span class="otag">CyberForge</span></a><a class="obj o-drone" href="projects/airframe.html" aria-label="Airframe"><img src="art/drone.webp" alt="" width="960" height="960" fetchpriority="high"><span class="otag">Airframe</span></a><a class="obj o-board" href="projects/raspberry-pi-5-workshop.html" aria-label="Raspberry Pi 5 Workshop"><img src="art/board.webp" alt="" width="1024" height="896" fetchpriority="high"><span class="otag">Raspberry Pi 5 Workshop</span></a><a class="obj o-lock" href="projects/redpilot.html" aria-label="RedPilot"><img src="art/lock.webp" alt="" width="760" height="760" fetchpriority="high"><span class="otag">RedPilot</span></a>
+      <a class="obj o-handheld" href="projects/flipper-zero-workshop.html" aria-label="Flipper Zero Workshop"><span class="ob"><img src="art/handheld.webp" alt="" width="745" height="860" fetchpriority="high"><i class="wv"></i><i class="cp"></i></span><span class="otag">Flipper Zero Workshop</span></a><a class="obj o-keyboard" href="projects/cyberforge.html" aria-label="CyberForge"><span class="ob"><img src="art/keyboard.webp" alt="" width="1216" height="768" fetchpriority="high"></span><span class="otag">CyberForge</span></a><a class="obj o-drone" href="projects/airframe.html" aria-label="Airframe"><span class="ob"><picture><source media="(prefers-reduced-motion:no-preference)" srcset="art/drone-body.webp"><img src="art/drone.webp" alt="" width="960" height="960" fetchpriority="high"></picture><i class="pp"><i></i></i><i class="pp"><i></i></i><i class="pp"><i></i></i><i class="pp"><i></i></i></span><span class="otag">Airframe</span></a><a class="obj o-board" href="projects/raspberry-pi-5-workshop.html" aria-label="Raspberry Pi 5 Workshop"><span class="ob"><img src="art/board.webp" alt="" width="1024" height="896" fetchpriority="high"><i class="led"></i><i class="led l-g"></i></span><span class="otag">Raspberry Pi 5 Workshop</span></a><a class="obj o-lock" href="projects/redpilot.html" aria-label="RedPilot"><span class="ob"><img src="art/lock.webp" alt="" width="760" height="760" fetchpriority="high"></span><span class="otag">RedPilot</span></a>
       <div class="lockup">
         <i class="g h1"></i><i class="g h2"></i><i class="g h3"></i><i class="g h4"></i><i class="g v1"></i><i class="g v2"></i>
         <span class="lab l1">Offensive</span><span class="lab l2">2026</span>
@@ -192,13 +193,14 @@
 
     <section id="contact" class="contact">
       <h2>Let’s talk</h2>
-      <img class="radio" src="art/handheld.webp" alt="" width="745" height="860" loading="lazy">
+      <span class="radio"><img src="art/handheld.webp" alt="" width="745" height="860" loading="lazy"><i class="wv"></i><i class="cp"></i></span>
       <p class="write">Write to me<a class="mail" href="mailto:geevarghesekthomas84@gmail.com">geevarghesekthomas84<br>@gmail.com</a></p>
       <ul class="find"><li><a href="https://www.linkedin.com/in/geevarghese-k-thomas" target="_blank" rel="noreferrer">LinkedIn</a></li><li><a href="https://github.com/geevarghesekthomas84-sys" target="_blank" rel="noreferrer">GitHub</a></li><li><a href="https://pypi.org/project/redpilot/" target="_blank" rel="noreferrer">RedPilot on PyPI</a></li></ul>
     </section>
   </main>
   <footer><span>© 2026 Geevarghese K Thomas</span><a href="#top">Back to top</a></footer>
   <script src="site.js?v=9"></script>
+  <script src="home.js?v=1"></script>
   <script src="cloth.js?v=1" defer></script>
   <script src="/menu.js?v=5" defer></script>
 </body>
