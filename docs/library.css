@@ -13,9 +13,6 @@ main{--H:clamp(560px,100svh - 88px,1040px);--px:clamp(20px,4vw,56px);--W:clamp(1
 @supports(rotate:atan2(1px,1px)){main{--A:atan2(var(--H)*var(--rise),var(--X))}}
 .intro,.spread{position:relative;overflow:hidden}
 .intro{height:var(--H);background:#080808;color:#fff}
-.band{position:absolute;left:var(--X);bottom:0;width:0;height:0}.band.dark{bottom:auto;top:0}
-.band i{position:absolute;left:-2600px;top:calc(var(--W)/-2);width:4000px;height:var(--W);transform-origin:2600px 50%;transform:rotate(var(--A));background:url(/art/lib/gold.webp) 0 0/420px;-webkit-mask:url(/art/lib/gg-band.svg) 0 0/auto 66.667%;mask:url(/art/lib/gg-band.svg) 0 0/auto 66.667%}
-.dark i{background:#161515}
 h1{position:absolute;left:0;right:0;top:calc(var(--H)*.075);text-align:center;font-weight:600;line-height:1;pointer-events:none}
 .cap{display:block;font:600 min(calc(var(--H)*.2),13.5vw)/.8 Outfit,Archivo,Arial,sans-serif;letter-spacing:-.025em;text-transform:uppercase}
 .scr{display:block;font:500 min(calc(var(--H)*.125),8.4vw)/1 WindSong,'Snell Roundhand',cursive;margin:0 0 -.46em -1.5em;position:relative;z-index:1}
@@ -42,14 +39,6 @@ h1{position:absolute;left:0;right:0;top:calc(var(--H)*.075);text-align:center;fo
 
 /* without scripts: a plain list of covers that link to the project pages */
 .fan{padding:40px var(--px)}.grp h3{font:600 34px/1 Outfit,Archivo,Arial,sans-serif;margin:30px 0 24px}.grp ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:24px}
-.c{container-type:inline-size;--fs:10cqw}
-.c>a{position:relative;display:block;aspect-ratio:1/1.475;overflow:hidden;border-radius:2px 5px 5px 2px;background:linear-gradient(115deg,#2b2822,#12110f 42%,#0b0b0b);color:#fff;text-decoration:none;touch-action:pan-y;-webkit-user-drag:none;user-select:none;transition:transform .3s cubic-bezier(.2,.85,.3,1),box-shadow .3s;box-shadow:0 0 0 1px rgba(255,255,255,.16),5px 6px 0 -1px #3a372f,-22px 20px 44px rgba(0,0,0,.85)}
-/* fold, staples and the shine on the paper */
-.c>a::after{content:'';position:absolute;inset:0;background:linear-gradient(#d8d2c2,#d8d2c2) 1px 24%/1px 7% no-repeat,linear-gradient(#d8d2c2,#d8d2c2) 1px 76%/1px 7% no-repeat,linear-gradient(90deg,rgba(255,255,255,.22),rgba(0,0,0,.5) 3.5%,rgba(255,255,255,.12) 6%,transparent 11%),linear-gradient(118deg,transparent 30%,rgba(255,255,255,.08) 46%,transparent 62%)}
-.c b{position:absolute;z-index:1;left:9%;top:6%;width:calc(var(--vis,100cqw) - 11cqw);font:500 var(--fs)/1.02 Outfit,Archivo,Arial,sans-serif;letter-spacing:-.025em}.c em{font-style:normal;font-weight:700;color:var(--gold)}
-.c .im{display:none}
-.c img{position:absolute;left:0;bottom:0;width:100%;height:auto;-webkit-mask:linear-gradient(transparent,#000 16%);mask:linear-gradient(transparent,#000 16%);-webkit-user-drag:none}
-
 /* the fan itself: library.js sets the size and the place of each cover */
 .js .fan{position:relative;padding:0;height:var(--fh,600px);clip-path:inset(-200px 0 0)}.js .grp,.js .grp ul{display:contents}.js .grp h3{display:none}
 .js .fan::after{content:'';position:absolute;z-index:90;left:0;right:0;bottom:-2px;height:30%;background:linear-gradient(transparent,rgba(8,8,8,.75) 60%,#080808 94%);pointer-events:none}
