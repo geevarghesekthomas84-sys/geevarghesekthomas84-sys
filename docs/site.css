@@ -23,7 +23,7 @@ ul{list-style:none}
 .cable .c-sh{stroke:#000;stroke-width:12;opacity:.32;transform:translate(3px,8px)}
 .cable .c-body{stroke:#343231;stroke-width:8}
 .cable .c-hi{stroke:#5d5955;stroke-width:1.6;transform:translate(-1px,-2px)}
-.ready .hero .cable path,.contact.in .cable path{transition:stroke-dashoffset 2.2s cubic-bezier(.5,0,.2,1) .25s;stroke-dashoffset:0}
+.ready .hero .cable path{transition:stroke-dashoffset 2.2s cubic-bezier(.5,0,.2,1) .25s;stroke-dashoffset:0}
 
 /* hero */
 .hero{height:100vh;height:100svh;min-height:620px;margin-top:-88px;overflow:hidden;--mx:0;--my:0}
@@ -96,15 +96,27 @@ ul{list-style:none}
 .zine h2{font-size:clamp(58px,7.6vw,136px);line-height:.94}
 .zine em{font-style:normal;color:var(--red);display:block}
 
-/* contact */
-.contact{min-height:min(820px,100svh);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:110px var(--pad) 90px;overflow:hidden}
-.contact .lockup{position:relative;left:auto;top:auto;transform:none;font-size:clamp(66px,14vw,230px)}
-.contact .h1{top:.12em}.contact .h2{top:.77em}
-.mail{position:relative;margin-top:clamp(40px,5vw,70px);background:#f4f2ee;color:var(--ink);font:400 clamp(20px,2.5vw,36px)/1.1 var(--serif);padding:.55em 1em .65em;text-decoration:none;transform:rotate(-2deg);box-shadow:0 12px 26px rgba(0,0,0,.45);transition:transform .2s,background .2s}
-.mail:hover{transform:rotate(0) scale(1.02);background:var(--red)}
-.find{position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 34px;margin-top:44px}
-.find a{display:inline-block;padding:10px 0;text-underline-offset:6px;text-decoration-thickness:1px}
-.find a:hover{color:var(--red)}
+/* contact: the radio in front of a giant title, like the project pages. It fills the screen between the nav and the footer */
+.contact{--H:clamp(560px,100svh - 146px,900px);--px:clamp(18px,4vw,56px);--fz:min(calc((100vw - 2*var(--px))/3.82),calc(var(--H)*.5));--up:34px;
+--a:calc(var(--up) + var(--fz)*.38);--rh:calc((var(--H) - 20px - var(--a))/.755);--room:calc(50vw - var(--px) - var(--rh)*.325 - 20px);
+position:relative;height:var(--H);overflow:hidden;background:#cfcfce url(art/concrete.webp) center/max(100%,1500px) auto;color:var(--ink)}
+.contact h2{position:absolute;left:-.033em;right:.033em;top:var(--up);text-align:center;font:900 var(--fz)/.76 'GG Cond','Arial Narrow',Arial,sans-serif;letter-spacing:-.035em;word-spacing:.1em;text-transform:uppercase;white-space:nowrap;color:var(--red)}
+.radio{position:absolute;left:50%;top:calc(var(--a) - var(--rh)*.129);height:var(--rh);width:auto;margin-left:calc(var(--rh)*-.433);transition:transform .9s cubic-bezier(.2,.85,.2,1)}
+.contact.wait .radio{transform:translateY(75%) rotate(22deg)}.contact.in .radio{transform:none}
+.write{position:absolute;left:var(--px);bottom:44px;font-size:19px;font-weight:600}
+.mail{display:block;margin-top:4px;padding-bottom:8px;border-bottom:4px solid;font:900 min(48px,calc(var(--room)/8.4))/1 'GG Cond','Arial Narrow',Arial,sans-serif;letter-spacing:-.01em;text-decoration:none;transition:color .15s}
+.mail:hover{color:#b5150e}
+.find{position:absolute;right:var(--px);bottom:44px;width:min(var(--room),260px);display:grid;gap:12px}
+.find a{display:grid;place-items:center;min-height:56px;padding:0 10px;border:3px solid var(--ink);font-size:18px;font-weight:700;text-decoration:none;transition:transform .15s}
+.find li:first-child a{background:var(--ink);color:#fff}.find a:hover{transform:translateY(-4px)}
+.contact :focus-visible{outline-color:var(--ink)}
+@media(max-width:1000px){
+.contact{--rh:min(112vw,640px);--up:30px;height:auto;padding:calc(var(--up) + var(--fz)*.62 - var(--rh)*.129) var(--px) 44px}
+.radio{position:relative;left:auto;top:auto;display:block;margin:0 auto calc(var(--rh)*-.07)}
+.write,.find{position:relative;left:auto;right:auto;bottom:auto;width:auto}
+.mail{width:max-content;max-width:100%;font-size:min(52px,calc((100vw - 2*var(--px))/8.4))}
+.find{margin-top:28px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+}
 footer{display:flex;justify-content:space-between;gap:20px;padding:24px var(--pad);border-top:1px solid #2c2a29;color:var(--grey);font-size:15px}
 footer a:hover{color:#fff}
 
@@ -136,7 +148,7 @@ footer a:hover{color:#fff}
 @media(max-width:759px){
 .hero{margin-top:-72px;min-height:600px}
 .lockup{--f:min(21vw,15vh)}
-.contact .lockup{font-size:20vw}.hud{display:none}
+.hud{display:none}
 .hero .lockup{top:47%}
 .hero-line{top:calc(47% + min(21vw,15vh)*1.14);font-size:17px;width:min(310px,82vw)}
 .l1,.l2{font-size:14px}
@@ -149,6 +161,5 @@ footer a:hover{color:#fff}
 .focus li{grid-template-columns:1fr}
 .focus b{font-size:52px}
 .work-h{padding:0 10px}
-.contact{min-height:620px}
 }
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}.cable path{stroke-dashoffset:0}.obj img{opacity:1;transform:none}html{scroll-behavior:auto}.wait .zine.wait img{transform:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}.cable path{stroke-dashoffset:0}.obj img{opacity:1;transform:none}html{scroll-behavior:auto}.wait .zine.wait img,.contact.wait .radio{transform:none}}
