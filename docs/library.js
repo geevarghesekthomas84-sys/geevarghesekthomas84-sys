@@ -107,4 +107,44 @@
   });
   if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
   var t;addEventListener('resize',function(){clearTimeout(t);t=setTimeout(fit,80)});
+
+  /* the stack fans out with the mouse and while you scroll past it */
+  var stack=$('.stack'),mouse=0;
+  function spread(){stack.style.setProperty('--f',(mouse+Math.min(1.4,scrollY/innerHeight*2)).toFixed(3))}
+  if(!calm){
+    addEventListener('scroll',spread,{passive:true});
+    if(matchMedia('(hover:hover)').matches)$('.intro').addEventListener('pointermove',function(e){mouse=e.clientX/innerWidth*2-.7;spread()});
+  }
+
+  /* the catalogue below lies shut and opens when you get to it: 24 pictures of the same 3D book */
+  (function(){
+    var bk=$('.bk'),N=24,pics=[],ready=false,seen=false,run=0,cv=document.createElement('canvas'),g=cv.getContext&&cv.getContext('2d');
+    if(calm||!g||!window.IntersectionObserver||(navigator.connection&&navigator.connection.saveData))return;
+    cv.width=1080;cv.height=843;cv.setAttribute('aria-hidden','true');bk.append(cv);bk.classList.add('wait');
+    function draw(i){g.clearRect(0,0,1080,843);g.drawImage(pics[i],0,0)}
+    function get(i){return new Promise(function(ok,no){var m=pics[i]=new Image();m.onload=function(){(m.decode?m.decode():Promise.resolve()).then(ok,ok)};m.onerror=no;m.src='/art/lib/open/'+(i<10?'0':'')+i+'.webp'})}
+    function give(){run++;bk.classList.remove('wait')}
+    function play(){
+      if(!ready||!seen||!bk.classList.contains('wait'))return;
+      var me=++run,t0=Math.max(performance.now(),2000);
+      requestAnimationFrame(function f(now){
+        if(me!==run)return;
+        var t=Math.min(1,Math.max(0,(now-t0)/1500));draw(Math.round((.5-Math.cos(t*Math.PI)/2)*(N-1)));
+        if(t<1)requestAnimationFrame(f);else give();
+      });
+    }
+    new IntersectionObserver(function(e){
+      e=e[e.length-1];seen=e.intersectionRatio>=.4;
+      if(seen)play();
+      else if(ready&&e.intersectionRatio<.08){run++;draw(0);bk.classList.add('wait')}
+    },{threshold:[0,.08,.4]}).observe(bk);
+    get(0).then(function(){if(!ready)draw(0)},give);
+    function rest(){
+      var l=[];for(var i=1;i<N;i++)l.push(get(i));
+      Promise.all(l).then(function(){ready=true;play()},give);
+    }
+    if(document.readyState==='complete')rest();else addEventListener('load',rest);
+    /* on a very slow line the open book is simply shown */
+    setTimeout(function(){if(!ready)give()},9000);
+  })();
 })();
