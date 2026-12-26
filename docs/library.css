@@ -47,8 +47,9 @@ h1{font:900 clamp(104px,15vw,270px)/.72 var(--cond);letter-spacing:-.035em;text-
 .fc img{display:block;width:100%;height:79%;object-fit:cover}
 .fc svg{width:62%;height:52%;margin:0 0 16% 10%}
 .fc i{position:absolute;left:10%;bottom:4%;font:500 calc(var(--H)*.036)/1 Archivo,Arial,sans-serif}.fc img~i{display:none}
-.fs{left:calc(50% - var(--t)/2);top:0;width:var(--t);height:100%;transform:rotateY(-90deg) translateZ(calc(var(--bw)/2));--k:calc(var(--H)/var(--h))}
-.fs .sp{box-shadow:none;border-radius:0}
+.fs{left:calc(50% - var(--t)/2 - .5px);top:0;width:calc(var(--t) + 1px);height:100%;transform:rotateY(-90deg) translateZ(calc(var(--bw)/2));--k:calc(var(--H)/var(--h))}
+/* glued to the cover: none of the shelf's hover or search lift */
+.fs .sp{box-shadow:none;border-radius:0;transform:none!important;transition:none;visibility:visible;opacity:1;filter:none;pointer-events:none}
 .fp{left:calc(50% - var(--t)/2);top:1.500%;width:var(--t);height:97%;transform:rotateY(90deg) translateZ(calc(var(--bw)/2 - 4px));background:repeating-linear-gradient(90deg,#efeae0 0 2px,#cbc5b8 2px 3px)}
 .fb{inset:0;transform:rotateY(180deg) translateZ(calc(var(--t)/2));background:var(--bg)}
 .ln{fill:none;stroke:var(--fg);stroke-width:1.6}.t{stroke-width:7}.cf{fill:var(--fg)}.af{fill:var(--ac)}.bf{fill:var(--bg)}.as,.bs{fill:none;stroke:var(--ac);stroke-width:5}.bs{stroke:var(--bg);stroke-width:7}
