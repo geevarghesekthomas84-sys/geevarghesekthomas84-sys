@@ -117,3 +117,16 @@ body .nav .brand .mark{position:relative;overflow:hidden}
 /* homepage: wait until the intro is over */
 .intro body:not(.ready) .mark,.intro body:not(.ready) .mark *{animation-play-state:paused}
 }
+
+/* Let's talk: a paper tag, slapped on after the logo; it rings now and then */
+.ct-w{display:block;white-space:nowrap}.ct-w span{display:inline-block;white-space:pre}
+@media(prefers-reduced-motion:no-preference){
+.nav-cta{background:linear-gradient(#eb2820,#eb2820) 0 100%/100% 0 no-repeat #f4f2ee;transition:transform .2s,box-shadow .2s,background-size .3s cubic-bezier(.3,.7,.2,1),scale .1s;animation:ct-slap .4s .95s cubic-bezier(.3,1.5,.5,1) backwards,ct-ring 8s 5s infinite}
+.nav-cta:hover,.nav-cta:focus-visible{background:linear-gradient(#eb2820,#eb2820) 0 100%/100% 100% no-repeat #f4f2ee;animation-play-state:running,paused}
+.nav-cta:active{scale:.92}
+@keyframes ct-slap{from{scale:2.2;rotate:18deg;opacity:0}}
+@keyframes ct-ring{0%,2.8%,5.6%,13.2%,16%,18.8%{rotate:-4deg}1.4%,4.2%,7%,11.8%,14.6%,17.4%{rotate:4deg}8.4%,10.4%,20.5%,to{rotate:0deg}}
+.ct-w{clip-path:inset(-.25em -.1em)}.ct-w span{text-shadow:0 1.6em 0 currentColor}
+.nav-cta:hover .ct-w span,.nav-cta:focus-visible .ct-w span{transform:translateY(-1.6em);transition:transform .38s calc(var(--i)*.022s) cubic-bezier(.3,.8,.2,1)}
+.intro body:not(.ready) .nav-cta{animation-play-state:paused}
+}

@@ -10,7 +10,11 @@
   btn.setAttribute('aria-label','Open menu');btn.setAttribute('aria-expanded','false');btn.setAttribute('aria-controls','mobile-menu');
   btn.innerHTML='<span></span><span></span>';
   var right=document.createElement('div');right.className='nav-r';
-  var cta=document.createElement('a');cta.className='nav-cta';cta.textContent="Let's talk";
+  var cta=document.createElement('a');cta.className='nav-cta';cta.setAttribute('aria-label',"Let's talk");
+  /* one span per letter, so that they can roll over one by one */
+  var word=document.createElement('span');word.className='ct-w';word.setAttribute('aria-hidden','true');
+  "Let's talk".split('').forEach(function(c,i){var l=document.createElement('span');l.textContent=c;l.style.setProperty('--i',i);word.appendChild(l)});
+  cta.appendChild(word);
   var contact=links.filter(function(l){return /contact/i.test(l.textContent)})[0];
   cta.href=contact?contact.getAttribute('href'):'/#contact';
   if(gh){gh.setAttribute('aria-label','GitHub');gh.parentNode.removeChild(gh);}
