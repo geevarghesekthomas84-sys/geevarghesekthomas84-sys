@@ -13,9 +13,9 @@
 .a-smile path,.a-line path{fill:none;stroke:var(--pink);stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
 .pola{left:calc(18.6*var(--u));top:calc(15.6*var(--u));width:calc(26*var(--u));transform:rotate(-8deg)}
 .pola>*,.paper-p>svg{position:absolute}
-.pola .paper-p{position:relative;overflow:hidden;padding:calc(1.4*var(--u)) calc(1.4*var(--u)) 0;background:#f4f4f3 url(art/photo-paper.webp?v=2) center/100% 100%;color:#0b0b0b;border-radius:3px}
+.pola .paper-p{position:relative;overflow:hidden;padding:calc(1.4*var(--u)) calc(1.4*var(--u)) 0;background:#fff url(art/photo-paper.webp?v=2) center/100% 100%;color:#0b0b0b;border-radius:3px}
 .pola::before{content:'';position:absolute;inset:0;border-radius:3px;box-shadow:0 calc(1.6*var(--u)) calc(3.4*var(--u)) #000}
-.paper-p>img{width:100%;height:auto;display:block}
+.paper-p>img{width:100%;height:auto;display:block;background:#fff}
 .pola figcaption{display:flex;justify-content:space-between;align-items:flex-start;padding:calc(.9*var(--u)) calc(.5*var(--u)) calc(1.5*var(--u));font-family:var(--pen);line-height:1}
 .c1{position:relative;font-size:calc(3.7*var(--u));margin-top:calc(.7*var(--u));white-space:nowrap}.c1 svg{position:absolute;left:0;bottom:-26%;width:96%;height:26%}
 .c2{font-size:calc(2.2*var(--u));line-height:1.12}
