@@ -102,7 +102,7 @@ body .nav .brand .mark{position:relative;overflow:hidden}
 .mark .gc{animation:gg-cut .12s .68s backwards}
 @keyframes gg-draw{from{stroke-dasharray:1 1;stroke-dashoffset:1}to{stroke-dasharray:1 1;stroke-dashoffset:0}}@keyframes gg-cut{from{opacity:0}}
 .nav .mark{animation:gg-frame .7s linear backwards}
-@keyframes gg-frame{0%,25%,50%,75%,99.9%{border-color:transparent;background-image:linear-gradient(#eb2820,#eb2820),linear-gradient(#eb2820,#eb2820),linear-gradient(#eb2820,#eb2820),linear-gradient(#eb2820,#eb2820);background-repeat:no-repeat;background-origin:border-box;background-clip:border-box;background-position:0 0,100% 0,100% 100%,0 100%}
+@keyframes gg-frame{0%,25%,50%,75%,99.9%{border-color:transparent;background-image:linear-gradient(var(--fc,#eb2820),var(--fc,#eb2820)),linear-gradient(var(--fc,#eb2820),var(--fc,#eb2820)),linear-gradient(var(--fc,#eb2820),var(--fc,#eb2820)),linear-gradient(var(--fc,#eb2820),var(--fc,#eb2820));background-repeat:no-repeat;background-origin:border-box;background-clip:border-box;background-position:0 0,100% 0,100% 100%,0 100%}
 0%{background-size:0 2px,2px 0,0 2px,2px 0}25%{background-size:100% 2px,2px 0,0 2px,2px 0}50%{background-size:100% 2px,2px 100%,0 2px,2px 0}75%{background-size:100% 2px,2px 100%,100% 2px,2px 0}99.9%{background-size:100% 2px,2px 100%,100% 2px,2px 100%}}
 /* every 8 s a light runs over it */
 .nav .mark::after{content:'';position:absolute;inset:-20% 0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.55) 50%,transparent 65%);transform:translateX(-120%);animation:gg-light 8s 2.5s infinite;pointer-events:none}
@@ -129,4 +129,21 @@ body .nav .brand .mark{position:relative;overflow:hidden}
 .ct-w{clip-path:inset(-.25em -.1em)}.ct-w span{text-shadow:0 1.6em 0 currentColor}
 .nav-cta:hover .ct-w span,.nav-cta:focus-visible .ct-w span{transform:translateY(-1.6em);transition:transform .38s calc(var(--i)*.022s) cubic-bezier(.3,.8,.2,1)}
 .intro body:not(.ready) .nav-cta{animation-play-state:paused}
+}
+
+/* GitHub: the frame runs round, the cat jumps in; now and then it ducks and has a look around */
+.gh-g{display:none}
+@media(prefers-reduced-motion:no-preference){
+body .nav .pill,body .nav .gh-link{--fc:#f4f2ee;animation:gg-frame .6s 1.1s linear backwards}
+body .nav .pill::before,body .nav .gh-link::before{z-index:1;animation:gh-jump .5s 1.55s cubic-bezier(.3,1.7,.5,1) backwards,gh-peek 8s 8.5s infinite}
+@keyframes gh-jump{from{translate:0 36px}}
+@keyframes gh-peek{0%,30%,to{translate:0 0;rotate:0deg}3%,6%{translate:0 34px;rotate:0deg}9%,11%{translate:0 15px;rotate:0deg}13%,16%{translate:-6px 14px;rotate:-14deg}19%,22%{translate:6px 14px;rotate:14deg}24%{translate:0 17px;rotate:0deg}27%{translate:0 -4px;rotate:0deg}}
+.gh-g{position:absolute;inset:0;display:grid;grid-template:repeat(4,1fr)/repeat(4,1fr)}
+.gh-g span{background:#eb2820;scale:0;transition:scale .16s calc(var(--i)*.008s)}
+body .nav .pill:hover,body .nav .gh-link:hover,body .nav .pill:focus-visible,body .nav .gh-link:focus-visible{background-color:#171717}
+.pill:hover .gh-g span,.gh-link:hover .gh-g span,.pill:focus-visible .gh-g span,.gh-link:focus-visible .gh-g span{scale:1.06;transition:scale .22s calc(var(--i)*.02s) cubic-bezier(.3,1.4,.5,1)}
+body .nav .pill:hover::before,body .nav .gh-link:hover::before,body .nav .pill:focus-visible::before,body .nav .gh-link:focus-visible::before{background:#171717;animation:gh-jump .5s 1.55s cubic-bezier(.3,1.7,.5,1) backwards,gh-peek 8s 8.5s infinite,gh-hop .5s .12s cubic-bezier(.3,.7,.3,1);animation-play-state:running,paused,running}   /* the first two stay in the list, or the cat would jump in again afterwards */
+@keyframes gh-hop{35%{translate:0 -6px;rotate:-10deg}70%{translate:0 1px;rotate:4deg}}
+body .nav .pill:active::before,body .nav .gh-link:active::before{scale:.85}
+.intro body:not(.ready) .nav .pill,.intro body:not(.ready) .nav .pill::before{animation-play-state:paused}
 }

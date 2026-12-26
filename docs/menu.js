@@ -17,7 +17,12 @@
   cta.appendChild(word);
   var contact=links.filter(function(l){return /contact/i.test(l.textContent)})[0];
   cta.href=contact?contact.getAttribute('href'):'/#contact';
-  if(gh){gh.setAttribute('aria-label','GitHub');gh.parentNode.removeChild(gh);}
+  if(gh){gh.setAttribute('aria-label','GitHub');
+    /* 16 squares that fill the button on hover, like the graph on a GitHub profile */
+    var sq=document.createElement('span');sq.className='gh-g';sq.setAttribute('aria-hidden','true');
+    [5,11,2,8,0,7,13,4,10,3,9,15,6,14,1,12].forEach(function(n){var q=document.createElement('span');q.style.setProperty('--i',n);sq.appendChild(q)});
+    gh.appendChild(sq);
+    gh.parentNode.removeChild(gh);}
   right.appendChild(cta);if(gh)right.appendChild(gh);right.appendChild(btn);
   nav.appendChild(right);
 
