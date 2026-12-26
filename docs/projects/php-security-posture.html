@@ -17,12 +17,12 @@
   <meta name="twitter:image" content="https://itgg.space/og.jpg" />
   <meta property="og:type" content="article" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <link rel="preload" as="image" href="/art/books/php-posture.webp" />
+  <link rel="preload" as="image" href="/art/draw/php-posture.webp" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Bruno+Ace&family=Instrument+Serif&family=Tektur:wght@700&family=Unbounded:wght@800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Bruno+Ace&family=Instrument+Serif&family=Patrick+Hand&family=Tektur:wght@700&family=Unbounded:wght@800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/book.css?v=1" />
-  <link rel="stylesheet" href="/project.css?v=6" />
+  <link rel="stylesheet" href="/project.css?v=7" />
   <link rel="stylesheet" href="/menu.css?v=7" />
   <script type="application/ld+json">
 {
@@ -41,7 +41,7 @@
 }
   </script>
 </head>
-<body style="--bg:#a9c0ff;--fg:#121013;--ac:#1d3fc4;--hl:#a9c0ff;--pl:#a9c0ff;--pi:#121013;--ew:6.83;--lw:2.66">
+<body style="--bg:#a9c0ff;--fg:#121013;--ac:#1d3fc4;--hl:#a9c0ff;--pl:#a9c0ff;--pi:#121013;--lw:2.66;--nl:3">
   <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="gg" viewBox="0 0 72 62"><path d="M30 44H14L6 36V12L14 4H36L42 8V11M64 26V20L58 16H36L28 24V48L36 56H58L64 50V38H48" fill="none" stroke="currentColor" stroke-width="8"/></symbol></svg>
   <header class="nav">
     <a class="brand" href="/" aria-label="GG home"><img class="mark" src="/logo.svg" alt="" width="36" height="31"><span class="lock">Geevarghese<br>K Thomas</span></a>
@@ -54,12 +54,14 @@
     <a class="gh-link" href="https://github.com/geevarghesekthomas84-sys" target="_blank" rel="noreferrer">GitHub ↗</a>
   </header>
   <main>
-    <header class="hero h-a"><div class="wrap">
-      <p class="crumbs"><a href="/library.html">Library</a> / Blue Team</p>
-      <h1 class="ti t-a">PHP Security Posture</h1>
-      <div class="lead"><p class="tagline">Check your PHP servers without attacking them</p><p class="acts"><a href="https://github.com/geevarghesekthomas84-sys/php-security-posture" target="_blank" rel="noreferrer">View on GitHub</a></p></div>
-      <div class="open" aria-hidden="true" style="--sp:url(/art/books/php-posture.webp)"><div class="boards"></div><div class="pg pr2"></div><div class="leaf"><div class="pg pl2"></div><div class="cov t-a"><span>PHP Security Posture</span></div></div></div>
-    </div></header>
+    <header class="hero h-a">
+      <div class="side">
+        <p class="crumbs"><a href="/library.html">Library</a> / Blue Team</p>
+        <h1 class="ti t-a">PHP Security Posture</h1>
+        <div class="lead"><p class="tagline">Check your PHP servers without attacking them</p><p class="acts"><a href="https://github.com/geevarghesekthomas84-sys/php-security-posture" target="_blank" rel="noreferrer">View on GitHub</a></p></div>
+      </div>
+      <div class="art" aria-hidden="true"><img src="/art/draw/php-posture.webp" width="1200" height="1249" alt="" fetchpriority="high"><p style="left:7.6%;top:4.1cqw;font-size:6.49cqw;transform:rotate(-1deg)">it never forgets.</p><p style="left:59.5%;bottom:4.1cqw;font-size:6.49cqw;transform:rotate(1deg)"><b>to patch.</b></p><div class="flap"><svg><use href="#gg"/></svg></div></div>
+    </header>
     <section class="read"><div class="wrap spread">
       <div><p class="intro">It reads the PHP version and settings on servers you are allowed to check, compares them with patched releases, and gives you a risk score. <mark>It sends no exploit payloads</mark>.</p><h2 class="small">Built with</h2><p class="with">Python, Docker, PHP-FPM, nginx, CycloneDX</p></div>
       <div><h2 class="t-a">What it does</h2><ul class="feats"><li>Checks PHP release levels and runtime settings</li><li>Audits several approved servers at once</li><li><mark>Risk score from 0 to 100</mark></li><li>Reports in JSON, CSV, Markdown, HTML and SARIF</li><li><mark>Docker lab</mark> with PHP-FPM and nginx to practise on</li></ul></div>

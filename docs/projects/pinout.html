@@ -17,12 +17,12 @@
   <meta name="twitter:image" content="https://itgg.space/og.jpg" />
   <meta property="og:type" content="article" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <link rel="preload" as="image" href="/art/books/pinout.webp" />
+  <link rel="preload" as="image" href="/art/draw/pinout.webp" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Bruno+Ace&family=Instrument+Serif&family=Tektur:wght@700&family=Unbounded:wght@800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Bruno+Ace&family=Instrument+Serif&family=Patrick+Hand&family=Tektur:wght@700&family=Unbounded:wght@800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/book.css?v=1" />
-  <link rel="stylesheet" href="/project.css?v=6" />
+  <link rel="stylesheet" href="/project.css?v=7" />
   <link rel="stylesheet" href="/menu.css?v=7" />
   <script type="application/ld+json">
 {
@@ -44,7 +44,7 @@
 }
   </script>
 </head>
-<body style="--bg:#17b3a3;--fg:#121013;--ac:#f3f1ed;--hl:#9be8de;--pl:#17b3a3;--pi:#121013;--ew:3.87;--lw:3.87">
+<body style="--bg:#17b3a3;--fg:#121013;--ac:#f3f1ed;--hl:#9be8de;--pl:#17b3a3;--pi:#121013;--lw:3.87;--nl:1">
   <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="gg" viewBox="0 0 72 62"><path d="M30 44H14L6 36V12L14 4H36L42 8V11M64 26V20L58 16H36L28 24V48L36 56H58L64 50V38H48" fill="none" stroke="currentColor" stroke-width="8"/></symbol></svg>
   <header class="nav">
     <a class="brand" href="/" aria-label="GG home"><img class="mark" src="/logo.svg" alt="" width="36" height="31"><span class="lock">Geevarghese<br>K Thomas</span></a>
@@ -57,12 +57,14 @@
     <a class="gh-link" href="https://github.com/geevarghesekthomas84-sys" target="_blank" rel="noreferrer">GitHub ↗</a>
   </header>
   <main>
-    <header class="hero h-d"><div class="wrap">
-      <p class="crumbs"><a href="/library.html">Library</a> / Simulators</p>
-      <h1 class="ti t-d">Pinout</h1>
-      <div class="lead"><p class="tagline">Learn hardware in 3D, then wire it up and press Run</p><p class="acts"><a href="https://pinout.itgg.space" target="_blank" rel="noreferrer">Open live demo</a><a href="https://github.com/geevarghesekthomas84-sys/pinout" target="_blank" rel="noreferrer">View on GitHub</a></p></div>
-      <div class="open" aria-hidden="true" style="--sp:url(/art/books/pinout.webp)"><div class="boards"></div><div class="pg pr2"></div><div class="leaf"><div class="pg pl2"></div><div class="cov t-d"><span>Pinout</span></div></div></div>
-    </div></header>
+    <header class="hero h-d">
+      <div class="side">
+        <p class="crumbs"><a href="/library.html">Library</a> / Simulators</p>
+        <h1 class="ti t-d">Pinout</h1>
+        <div class="lead"><p class="tagline">Learn hardware in 3D, then wire it up and press Run</p><p class="acts"><a href="https://pinout.itgg.space" target="_blank" rel="noreferrer">Open live demo</a><a href="https://github.com/geevarghesekthomas84-sys/pinout" target="_blank" rel="noreferrer">View on GitHub</a></p></div>
+      </div>
+      <div class="art" aria-hidden="true"><img src="/art/draw/pinout.webp" width="1200" height="1249" alt="" fetchpriority="high"><p style="left:25.7%;top:4.6cqw;font-size:6.49cqw;transform:rotate(-1deg)">every leg</p><p style="left:40.5%;bottom:2.7cqw;font-size:6.49cqw;transform:rotate(1deg)"><b>has a name.</b></p><div class="flap"><svg><use href="#gg"/></svg></div></div>
+    </header>
     <section class="read"><div class="wrap spread">
       <div><p class="intro long">Datasheets and product photos don’t show where the chip is or what each pin does. Pinout puts every device in front of you as a 3D model you can <mark>turn, take apart and read like a map</mark>, then moves you to a 3D workbench to wire real circuits. It runs in the browser with nothing to install and no account. An unofficial educational project, shared as a showcase.</p><h2 class="small">Built with</h2><p class="with">Three.js, WebGL, Circuit simulator, Interactive 3D</p></div>
       <div><h2 class="t-d">What it does</h2><ul class="feats"><li><mark>64 devices modelled in 3D</mark> at real dimensions, from Arduino and ESP32 to HackRF, Proxmark3, flash programmers and CAN interfaces</li><li>Hover any pin for its name and job; assemble a board or lift a case to see inside</li><li>A page per device: specs, full pin table, cautions, real uses and a first session</li><li>Sort, filter and compare devices side by side</li><li>3D workbench: wire boards, sensors, displays and radios, press Run, with a <mark>5 V on 3.3 V warning</mark></li><li><mark>63 guided missions</mark> across 8 learning paths, from blinking an LED to sniffing a CAN bus</li></ul></div>
