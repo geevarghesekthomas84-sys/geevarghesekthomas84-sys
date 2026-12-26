@@ -19,10 +19,10 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Bruno+Ace&family=Instrument+Serif&family=Tektur:wght@700&family=Unbounded:wght@800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Bruno+Ace&family=Instrument+Serif&family=Outfit:wght@600&family=Tektur:wght@700&family=Unbounded:wght@800&family=WindSong:wght@500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/menu.css?v=7" />
   <link rel="stylesheet" href="/book.css?v=2" />
-  <link rel="stylesheet" href="/library.css?v=4" />
+  <link rel="stylesheet" href="/library.css?v=5" />
   <noscript><style>.find,.desk{display:none!important}.room{display:block!important}.case{max-width:1000px;margin:auto}@media(max-width:1100px){.x{display:block!important;padding:14px 18px 24px;background:#f3f1ed}}</style></noscript>
 </head>
 <body>
@@ -38,13 +38,24 @@
     <a class="gh-link" href="https://github.com/geevarghesekthomas84-sys" target="_blank" rel="noreferrer">GitHub ↗</a>
   </header>
 
-  <main class="lib">
-    <header class="top"><h1>Library</h1>
-      <div class="find"><p>Everything I’ve published, one book each. Pull one off the shelf.</p>
-        <label class="q"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><circle cx="10.500" cy="10.500" r="7"/><path d="M16 16l6 6"/></svg><input type="search" id="q" placeholder="Search 28 books" aria-label="Search 28 books" autocomplete="off"></label>
-        <label class="lv"><input type="checkbox" id="lv"><span>Only live sites (10)</span></label>
-        <p class="n" id="n" role="status"></p></div>
+  <main>
+    <header class="intro">
+      <div class="band" aria-hidden="true"><i></i></div>
+      <h1><span class="scr">Project</span> <span class="cap">Library</span></h1>
+      <p class="l l1">Geevarghese K Thomas</p><p class="l l2">[2026]</p>
+      <img class="stack" src="/art/lib/stack.webp" alt="Three black and gold library catalogues with a glowing keyhole on the cover" width="1216" height="1049" fetchpriority="high">
+      <p class="l l3">Everything I’ve published, one book each</p><p class="l l4"><a href="#find">Find a book</a></p>
     </header>
+    <div class="grey">
+      <div class="spread"><div class="band dark" aria-hidden="true"><i></i></div>
+        <img src="/art/lib/open.webp" alt="The open catalogue. On the shelves: 7 Red Team, 3 Blue Team, 6 Simulators, 2 Creative, 5 AI and 5 Tools books" width="1344" height="1049" loading="lazy"></div>
+      <div class="lib">
+    <div class="top" id="find"><h2>Pull one off the shelf</h2>
+      <div class="find">
+        <label class="q"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><circle cx="10.500" cy="10.500" r="7"/><path d="M16 16l6 6"/></svg><input type="search" id="q" placeholder="Search 28 books" aria-label="Search 28 books" autocomplete="off"></label>
+        <div class="un"><label class="lv"><input type="checkbox" id="lv"><span>Only live sites (10)</span></label>
+        <p class="n" id="n" role="status"></p></div></div>
+    </div>
     <div class="room">
       <aside class="desk" id="desk" aria-label="Open book"><div class="bx"><div class="b3"><div class="f fb"></div><div class="f fp"></div><div class="f fs"></div><div class="f fc"></div></div></div><div class="inf" aria-live="polite"><p class="cat"></p><h2></h2><div class="tx"></div></div></aside>
       <div class="case"><div class="sh"><section class="gr"><h2>Red Team <span>7</span></h2><ul><li class="b k-a" id="gg-suite" style="--w:66;--h:262;--bg:#121013;--fg:#f3f1ed;--ac:#eb2820;--fs:39.6"><a class="sp" href="/projects/gg-suite.html"><b>GG Suite</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a>
@@ -99,9 +110,11 @@
 <li class="b k-d" id="apexbank" style="--w:60;--h:268;--bg:#ffe48a;--fg:#121013;--ac:#121013;--fs:28.4"><a class="sp" href="/projects/apexbank.html"><b>ApexBank</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a>
 <div class="x"><p class="d">Full-stack digital banking platform with real-time fraud detection, multi-currency accounts, and glassmorphism UI.</p><p class="m">TypeScript · banking, fraud-detection, fullstack</p><p class="go"><a href="/projects/apexbank.html">About this project</a><a href="https://github.com/geevarghesekthomas84-sys/apexbank" target="_blank" rel="noreferrer">GitHub</a></p></div><template><b>ApexBank</b><img alt="" data-src="/art/lib/c-apexbank.webp" width="560" height="585"><i>Geevarghese K Thomas</i></template></li></ul></section></div></div>
     </div>
+      </div>
+    </div>
   </main>
   <footer><span>© 2026 Geevarghese K Thomas</span><a href="/">Home</a></footer>
-  <script src="/library.js?v=1" defer></script>
+  <script src="/library.js?v=2" defer></script>
   <script src="/menu.js?v=5" defer></script>
 </body>
 </html>

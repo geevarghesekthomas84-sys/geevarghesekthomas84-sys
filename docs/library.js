@@ -66,10 +66,12 @@
   });
   function start(){
     var b=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1)));
-    if(b&&b._t){if(b!==cur)open(b,false);if(small.matches)$('.sp',b).scrollIntoView({block:'center'})}
+    if(b&&b._t){if(b!==cur)open(b,false);if(small.matches)$('.sp',b).scrollIntoView({block:'center'});else $('#find').scrollIntoView()}
     else if(!small.matches&&!cur)open(document.getElementById('redpilot'),false);
   }
   addEventListener('hashchange',start);
+  /* the browser jumps to the shelf by itself once the page has loaded: bring the open book back into view */
+  addEventListener('load',function(){if(cur&&location.hash==='#'+cur.id&&!small.matches)setTimeout(function(){$('#find').scrollIntoView()},60)});
   small.addEventListener('change',function(){var b=cur;close();if(b)open(b,false);else start()});
   find();start();
 })();
