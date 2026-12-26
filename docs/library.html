@@ -19,142 +19,13 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Bricolage+Grotesque:opsz,wght@12..96,700..800&family=Instrument+Serif&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Bruno+Ace&family=Instrument+Serif&family=Tektur:wght@700&family=Unbounded:wght@800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/menu.css?v=7" />
-  <style>
-    :root{--bg:#171717;--ink:#eeebe5;--muted:#b3ada7;--dim:#96908b;--line:#3a3735;--lime:#eb2820;--pink:#eb2820;--card:#0e0c0e;--display:'GG Cond','Arial Narrow',Arial,sans-serif;--hand:'Instrument Serif',Georgia,serif}
-    *{box-sizing:border-box;margin:0;padding:0}
-    html{scroll-behavior:smooth;scrollbar-width:none}
-    html::-webkit-scrollbar{display:none}
-    body{background-color:var(--bg);background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:44px 44px;background-position:center top;color:var(--ink);font-family:Archivo,Arial,sans-serif;overflow-x:hidden}
-
-    /* NAV */
-    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;padding:0 5vw;position:sticky;top:0;z-index:50;background:rgba(11,12,11,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-    .brand{color:var(--ink);font:900 22px var(--display);text-decoration:none;letter-spacing:-2px}
-    .brand span{color:var(--lime)}
-    .nav-links{display:flex;gap:10px;align-items:center}
-    .nav-links a{font:500 11px Archivo,Arial,sans-serif;color:var(--ink);text-decoration:none;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:9px 16px;transition:border-color .2s,background .2s,color .2s}
-    .nav-links a:hover{border-color:var(--lime);color:var(--lime);background:rgba(235,40,32,.06)}
-    .nav-links a.active{border-color:var(--lime);color:var(--lime)}
-    .gh-link{border:1px solid var(--line);border-radius:999px;padding:11px 17px;color:var(--ink);text-decoration:none;font:500 11px Archivo,Arial,sans-serif;transition:border-color .2s,background .2s}
-    .gh-link:hover{border-color:var(--lime);background:rgba(235,40,32,.06)}
-
-    /* HERO */
-    .hero{padding:clamp(50px,7vw,100px) 6vw 0;position:relative;z-index:2;overflow:hidden}
-    .hero-top{max-width:1300px;margin:0 auto;position:relative}
-    .eyebrow{font:500 11px Archivo,Arial,sans-serif;letter-spacing:.14em;color:var(--muted);margin-bottom:20px;text-transform:uppercase}
-    .hero h1{line-height:.9;margin:0}
-    .hero-sub{color:var(--muted);font-size:16px;line-height:1.7;max-width:560px;margin:34px 0 30px}
-    .signature{font:700 clamp(26px,3.2vw,42px) var(--hand);color:var(--lime);transform:rotate(-3deg);display:inline-block;margin-bottom:6px}
-
-
-    /* SEARCH */
-    .search-bar{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid #fff;border-radius:999px;padding:0 24px;width:100%;max-width:560px;transition:box-shadow .2s,border-color .2s}
-    .search-bar:focus-within{border-color:var(--lime);box-shadow:5px 5px 0 var(--lime)}
-    .search-bar svg{width:17px;height:17px;color:var(--muted);flex-shrink:0}
-    .search-bar input{flex:1;background:none;border:none;outline:none;color:var(--ink);font:500 14px Archivo,Arial,sans-serif;padding:16px 0}
-    .search-bar input::placeholder{color:var(--dim)}
-    .clear-btn{background:none;border:none;color:var(--muted);font-size:18px;cursor:pointer;display:none;padding:0 0 0 8px;line-height:1}
-    .clear-btn.show{display:block}
-    .clear-btn:hover{color:var(--ink)}
-    .hero-count{font:500 12px Archivo,Arial,sans-serif;color:var(--dim);letter-spacing:.06em;margin-top:16px}
-    .hero-count b{color:var(--lime);font-weight:500}
-
-    /* FILTERS */
-    .filters,.grid{max-width:1300px;margin-left:auto;margin-right:auto;padding-left:6vw;padding-right:6vw;position:relative;z-index:2}
-    .filters{display:flex;gap:8px;flex-wrap:wrap;padding-top:10px}
-    .filter{font:500 12px Archivo,Arial,sans-serif;color:var(--ink);background:transparent;border:1px solid #4a514b;border-radius:999px;padding:10px 18px;cursor:pointer;transition:all .2s;letter-spacing:.04em}
-    .filter:hover{border-color:var(--lime);color:var(--lime)}
-    .filter.active{color:#0b0c0b;background:var(--lime);border-color:var(--lime)}
-    .filter .n{opacity:.55;margin-left:6px;font-size:11px}
-
-    /* GRID */
-    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:26px;padding-top:34px;padding-bottom:110px}
-
-    /* CARD */
-    .card{--c:#eb2820;position:relative;background:var(--card);border:1px solid var(--line);border-radius:4px;padding:26px;text-decoration:none;color:inherit;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s}
-    .card:hover{transform:translate(-5px,-5px);box-shadow:9px 9px 0 var(--c);border-color:var(--c)}
-    .card-num{position:absolute;right:20px;top:14px;font:900 44px/1 var(--display);letter-spacing:-.05em;color:var(--card);-webkit-text-stroke:2px var(--c);paint-order:stroke fill;opacity:.9}
-    .card-head{display:flex;align-items:center;gap:14px;margin-bottom:18px;padding-right:70px}
-    .card-icon{width:46px;height:46px;border-radius:4px;display:flex;align-items:center;justify-content:center;font:900 14px var(--display);flex-shrink:0;background:var(--c);color:#0b0c0b;transform:rotate(-5deg);transition:transform .25s}
-    .card:hover .card-icon{transform:rotate(3deg) scale(1.06)}
-    .card-name{font:900 15px/1.2 var(--display);text-transform:uppercase;letter-spacing:-.01em;overflow-wrap:anywhere}
-    .card-cat{font:500 10px Archivo,Arial,sans-serif;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;margin-top:5px}
-    .card-desc{color:var(--muted);font-size:13.5px;line-height:1.7;flex:1;margin-bottom:20px}
-    .card-desc .hl{background:var(--c);color:#0b0c0b;font-weight:700;padding:0 2px}
-    .card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px dashed #3a403c;padding-top:14px}
-    .card-tags{display:flex;gap:6px;flex-wrap:wrap;flex:1}
-    .tag{font:500 10px Archivo,Arial,sans-serif;color:var(--muted);border:1px solid var(--line);border-radius:3px;padding:4px 8px;letter-spacing:.02em}
-    .tag.live{color:#0b0c0b;background:var(--lime);border-color:var(--lime)}
-    .card-lang{font:500 11px Archivo,Arial,sans-serif;color:var(--ink);flex-shrink:0;display:flex;align-items:center;gap:6px}
-    .card-lang::before{content:'';width:7px;height:7px;background:var(--c)}
-    .card-arrow{color:var(--muted);font-size:17px;transition:color .2s,transform .2s}
-    .card:hover .card-arrow{color:var(--c);transform:translateX(3px)}
-
-    /* EMPTY */
-    .empty{grid-column:1/-1;text-align:center;padding:80px 20px}
-    .empty-q{font:900 24px var(--display);text-transform:uppercase;margin-bottom:10px}
-    .empty-sub{color:var(--muted);font-size:14px}
-
-    /* FOOTER */
-    footer{border-top:1px solid var(--line);padding:25px 6vw;display:flex;justify-content:space-between;color:var(--muted);font:10px Archivo,Arial,sans-serif;position:relative;z-index:2}
-
-    .card{opacity:0;animation:cardIn .5s ease forwards}
-    @keyframes cardIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
-    @media(prefers-reduced-motion:reduce){.mq-track,.burst{animation:none}}
-
-    @media(max-width:760px){
-      .nav{padding:0 5vw}
-      .nav-links{display:none}
-      .hero{padding:40px 5vw 0}
-      .filters,.grid{padding-left:5vw;padding-right:5vw}
-      .grid{grid-template-columns:1fr;gap:20px;padding-bottom:80px}
-      footer{padding:20px 5vw;flex-direction:column;gap:8px}
-    }
-  
-    /* ── desk theme ── */
-    body{font-size:17px}
-    .hero{padding-top:clamp(40px,5vw,80px);overflow:visible}
-    .hero h1{font:800 clamp(84px,17vw,270px)/.8 var(--display);letter-spacing:-.03em;word-spacing:.07em;color:var(--lime);margin-left:-.02em}
-    .hero-sub{color:var(--ink);font-size:18px;margin:34px 0 28px;max-width:520px}
-    .search-bar{border-radius:0;background:#f4f2ee;border:0;color:#0d0b0d}
-    .search-bar:focus-within{box-shadow:0 0 0 3px var(--lime)}
-    .search-bar svg{color:#0d0b0d}
-    .search-bar input{color:#0d0b0d;font:500 18px Archivo,Arial,sans-serif;padding:17px 0}
-    .search-bar input::placeholder{color:#6b6460}
-    .clear-btn,.clear-btn:hover{color:#0d0b0d;padding:8px 0 8px 10px;font-size:24px}
-    .hero-count{font-size:16px;letter-spacing:0;color:var(--muted)}
-    .hero-count b{color:var(--ink);font-weight:700}
-    .strip{background:#000;overflow:hidden;padding:9px 0;margin:clamp(44px,5vw,80px) 0 clamp(36px,4vw,60px);position:relative;z-index:2}
-    .strip div{display:flex;width:max-content;animation:run 60s linear infinite}
-    .strip img{height:46px;width:auto;margin-right:24px;flex:none;display:block}
-    @keyframes run{to{transform:translateX(-50%)}}
-    .filters,.grid{max-width:1520px}
-    .filter{border-radius:0;font:700 17px/1 Archivo,Arial,sans-serif;font-stretch:80%;letter-spacing:0;padding:14px 18px;border-color:#5c5653}
-    .filter:hover{border-color:#fff;color:#fff}
-    .filter .n{opacity:.75;font-size:14px;font-weight:500}
-    .card{border:0;border-radius:0;padding:28px 28px 24px;clip-path:polygon(0 0,calc(100% - 26px) 0,100% 26px,100% 100%,26px 100%,0 calc(100% - 26px))}
-    .card,.card *{transition:background .15s,color .15s}
-    .card:hover,.card:focus-visible{transform:none;box-shadow:none;background:var(--lime);color:#0d0b0d}
-    .card-head{padding:0;margin-bottom:14px}
-    .card-name{font:800 42px/.92 var(--display);text-transform:lowercase;letter-spacing:-.02em;word-spacing:.08em}
-    .card-cat{font:400 16px Archivo,Arial,sans-serif;letter-spacing:0;text-transform:none;color:#ff7a62;margin-top:8px}
-    .card-desc{font-size:16px;line-height:1.5;color:#cfc9c3}
-    .card-foot{border-top:1px solid #3a3335}
-    .tag{font:500 13px Archivo,Arial,sans-serif;border-radius:0;border:0;padding:0;color:var(--muted)}
-    .card-tags{gap:4px 12px}
-    .tag.live{background:none;color:#fff;font-weight:700}
-    .card-lang{font:500 14px Archivo,Arial,sans-serif}.card-lang::before{content:none}
-    .card:hover .card-cat,.card:hover .card-desc,.card:hover .tag,.card:hover .card-lang,.card:hover .card-arrow,.card:focus-visible .card-cat,.card:focus-visible .card-desc,.card:focus-visible .tag,.card:focus-visible .card-lang{color:#0d0b0d}
-    .card:hover .card-foot{border-color:rgba(0,0,0,.4)}
-    .card-desc .hl,.card-name .hl{background:#fff;color:#0d0b0d}
-    footer{font-size:15px}
-    .filter:focus-visible,.card:focus-visible{outline:3px solid #fff;outline-offset:2px}
-    @media(prefers-reduced-motion:reduce){.strip div,.card{animation:none;opacity:1}}
-  </style>
+  <link rel="stylesheet" href="/library.css?v=1" />
+  <noscript><style>.find,.desk{display:none!important}.room{display:block!important}.case{max-width:1000px;margin:auto}@media(max-width:1100px){.x{display:block!important;padding:14px 18px 24px;background:#f3f1ed}}</style></noscript>
 </head>
 <body>
-  
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="gg" viewBox="0 0 72 62"><path d="M30 44H14L6 36V12L14 4H36L42 8V11M64 26V20L58 16H36L28 24V48L36 56H58L64 50V38H48" fill="none" stroke="currentColor" stroke-width="8"/></symbol></svg>
   <header class="nav">
     <a class="brand" href="index.html" aria-label="GG home"><img class="mark" src="/logo.svg" alt="" width="36" height="31"><span class="lock">Geevarghese<br>K Thomas</span></a>
     <div class="nav-links">
@@ -166,129 +37,70 @@
     <a class="gh-link" href="https://github.com/geevarghesekthomas84-sys" target="_blank" rel="noreferrer">GitHub ↗</a>
   </header>
 
-  <main>
-    <div class="hero">
-      <div class="hero-top">
-        <h1>the library</h1>
-        <p class="hero-sub">Everything I’ve published: security tools, AI systems, simulators and a few things made for fun. Search it or pick a category.</p>
-        <div class="search-bar">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
-          <input type="text" id="search" placeholder="Search projects" aria-label="Search projects" autocomplete="off" />
-          <button class="clear-btn" id="clearBtn" aria-label="Clear search">&times;</button>
-        </div>
-        <p class="hero-count" id="heroCount"></p>
-      </div>
+  <main class="lib">
+    <header class="top"><h1>Library</h1>
+      <div class="find"><p>Everything I’ve published, one book each. Pull one off the shelf.</p>
+        <label class="q"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><circle cx="10.500" cy="10.500" r="7"/><path d="M16 16l6 6"/></svg><input type="search" id="q" placeholder="Search 28 books" aria-label="Search 28 books" autocomplete="off"></label>
+        <label class="lv"><input type="checkbox" id="lv"><span>Only live sites (9)</span></label>
+        <p class="n" id="n" role="status"></p></div>
+    </header>
+    <div class="room">
+      <aside class="desk" id="desk" aria-label="Open book"><div class="bx"><div class="b3"><div class="f fb"></div><div class="f fp"></div><div class="f fs"></div><div class="f fc"></div></div></div><div class="inf" aria-live="polite"><p class="cat"></p><h2></h2><div class="tx"></div></div></aside>
+      <div class="case"><div class="sh"><section class="gr"><h2>Red Team <span>7</span></h2><ul><li class="b k-a" id="gg-suite" style="--w:66;--h:262;--bg:#121013;--fg:#f3f1ed;--ac:#eb2820;--fs:39.6"><a class="sp" href="/projects/gg-suite.html"><b>GG Suite</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a>
+<div class="x"><p class="d">Free, open-source web security testing suite on the ZAP engine: intercepting proxy, crawl-and-audit scanner with logged-in scans, Repeater, Intruder, Sequencer, Collaborator, a full logger, an AI assistant and an MCP server.</p><p class="m">Java · web-security, proxy, zap, pentest</p><p class="go"><a href="/projects/gg-suite.html">About this project</a><a href="https://github.com/geevarghesekthomas84-sys/gg-suite-ai" target="_blank" rel="noreferrer">GitHub</a></p></div><template><b>GG Suite</b><img alt="" data-src="/art/lib/c-gg-suite.webp" width="560" height="585"><i>Geevarghese K Thomas</i></template></li>
+<li class="b k-b" id="redpilot" style="--w:80;--h:276;--bg:#eb2820;--fg:#121013;--ac:#f3f1ed;--fs:43.7" data-live><a class="sp" href="/projects/redpilot.html"><b>RedPilot</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a>
+<div class="x"><p class="d">AI-orchestrated offensive security framework. Automated recon, CVE mapping, exploit POC generation &amp; remediation. CLI, API, MCP, and dashboard.</p><p class="m">Python · ai, pentesting, cli, mcp</p><p class="go"><a href="/projects/redpilot.html">About this project</a><a href="https://redpilot.itgg.space" target="_blank" rel="noreferrer">Live site</a><a href="https://github.com/geevarghesekthomas84-sys/redpilot" target="_blank" rel="noreferrer">GitHub</a></p></div><template><b>RedPilot</b><img alt="" data-src="/art/lib/c-redpilot.webp" width="560" height="585"><i>Geevarghese K Thomas</i></template></li>
+<li class="b k-c" id="recon-blade" style="--w:52;--h:244;--bg:#f3f1ed;--fg:#121013;--ac:#eb2820;--fs:31.2"><a class="sp" href="https://github.com/geevarghesekthomas84-sys/geevarghesekthomas84-sys/blob/main/gists/recon_blade.py"><b>Recon Blade</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a>
+<div class="x"><p class="d">All-in-one offensive recon multi-tool. Port scanning, HTTP header auditing, subdomain enumeration, DNS records, WHOIS, and tech fingerprinting with HTML report export.</p><p class="m">Python · recon, scanning, osint</p><p class="go"><a href="https://github.com/geevarghesekthomas84-sys/geevarghesekthomas84-sys/blob/main/gists/recon_blade.py" target="_blank" rel="noreferrer">GitHub</a></p></div><template><b>Recon Blade</b><img alt="" data-src="/art/lib/c-recon-blade.webp" width="560" height="585"><i>Geevarghese K Thomas</i></template></li>
+<li class="b k-d" id="ghostkit" style="--w:62;--h:268;--bg:#8f1512;--fg:#f3f1ed;--ac:#121013;--fs:28.4"><a class="sp" href="/projects/ghostkit.html"><b>GhostKit</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a>
+<div class="x"><p class="d">Portable cybersecurity suite for USB deployment — AI-assisted network auditing, web vulnerability scanning, packet analysis, and an offline AI Security Assistant.</p><p class="m">Python · nmap, nuclei, usb, portable</p><p class="go"><a href="/projects/ghostkit.html">About this project</a><a href="https://github.com/geevarghesekthomas84-sys/GhostKit" target="_blank" rel="noreferrer">GitHub</a></p></div><template><b>GhostKit</b><img alt="" data-src="/art/lib/c-ghostkit.webp" width="560" height="585"><i>Geevarghese K Thomas</i></template></li>
+<li class="b k-e" id="portsight" style="--w:44;--h:226;--bg:#121013;--fg:#ff5a4a;--ac:#eb2820;--fs:20.2"><a class="sp" href="https://github.com/geevarghesekthomas84-sys/PortSight"><b>PortSight</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a>
+<div class="x"><p class="d">High-performance, multithreaded TCP port scanner with service detection and differential scan comparison.</p><p class="m">Python · networking, scanner, threads</p><p class="go"><a href="https://github.com/geevarghesekthomas84-sys/PortSight" target="_blank" rel="noreferrer">GitHub</a></p></div><template><b>PortSight</b><svg viewBox="-3 -3 106 106" aria-hidden="true"><circle cx="8" cy="8" r="4" class="ln"/><circle cx="22" cy="8" r="4" class="ln"/><circle cx="36" cy="8" r="4" class="ln"/><circle cx="50" cy="8" r="4" class="ln"/><circle cx="64" cy="8" r="4" class="ln"/><circle cx="78" cy="8" r="4" class="ln"/><circle cx="92" cy="8" r="4" class="ln"/><circle cx="8" cy="22" r="4" class="ln"/><circle cx="22" cy="22" r="4" class="ln"/><circle cx="36" cy="22" r="5.2" class="af"/><circle cx="50" cy="22" r="4" class="ln"/><circle cx="64" cy="22" r="4" class="ln"/><circle cx="78" cy="22" r="4" class="ln"/><circle cx="92" cy="22" r="4" class="ln"/><circle cx="8" cy="36" r="4" class="ln"/><circle cx="22" cy="36" r="4" class="ln"/><circle cx="36" cy="36" r="4" class="ln"/><circle cx="50" cy="36" r="4" class="ln"/><circle cx="64" cy="36" r="4" class="ln"/><circle cx="78" cy="36" r="4" class="ln"/><circle cx="92" cy="36" r="4" class="ln"/><circle cx="8" cy="50" r="4" class="ln"/><circle cx="22" cy="50" r="4" class="ln"/><circle cx="36" cy="50" r="4" class="ln"/><circle cx="50" cy="50" r="5.2" class="af"/><circle cx="64" cy="50" r="4" class="ln"/><circle cx="78" cy="50" r="5.2" class="af"/><circle cx="92" cy="50" r="4" class="ln"/><circle cx="8" cy="64" r="4" class="ln"/><circle cx="22" cy="64" r="4" class="ln"/><circle cx="36" cy="64" r="4" class="ln"/><circle cx="50" cy="64" r="4" class="ln"/><circle cx="64" cy="64" r="4" class="ln"/><circle cx="78" cy="64" r="4" class="ln"/><circle cx="92" cy="64" r="4" class="ln"/><circle cx="8" cy="78" r="4" class="ln"/><circle cx="22" cy="78" r="4" class="ln"/><circle cx="36" cy="78" r="4" class="ln"/><circle cx="50" cy="78" r="4" class="ln"/><circle cx="64" cy="78" r="5.2" class="af"/><circle cx="78" cy="78" r="4" class="ln"/><circle cx="92" cy="78" r="4" class="ln"/><circle cx="8" cy="92" r="4" class="ln"/><circle cx="22" cy="92" r="4" class="ln"/><circle cx="36" cy="92" r="4" class="ln"/><circle cx="50" cy="92" r="4" class="ln"/><circle cx="64" cy="92" r="4" class="ln"/><circle cx="78" cy="92" r="4" class="ln"/><circle cx="92" cy="92" r="4" class="ln"/><path class="as" d="M22 22L50 50L78 50L64 78"/></svg><i>Geevarghese K Thomas</i></template></li>
+<li class="b k-f" id="reverse-shell-gen" style="--w:58;--h:256;--bg:#eb2820;--fg:#f3f1ed;--ac:#121013;--fs:15.6"><a class="sp" href="https://github.com/geevarghesekthomas84-sys/reverse-shell-generator"><b>Reverse Shell Gen</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a>
+<div class="x"><p class="d">Web-based reverse shell payload generator. Supports Bash, Python, PowerShell, PHP, Ruby, Perl, Netcat. One-click copy with dark hacker UI.</p><p class="m">HTML · payloads, pentesting, web</p><p class="go"><a href="https://github.com/geevarghesekthomas84-sys/reverse-shell-generator" target="_blank" rel="noreferrer">GitHub</a></p></div><template><b>Reverse Shell Gen</b><svg viewBox="-3 -3 106 106" aria-hidden="true"><path class="ln t" d="M92 26H34a24 24 0 0 0 0 48H60"/><path class="cf" d="M58 58L84 74L58 90Z"/><path class="ln t" d="M8 6L20 14L8 22M26 22H42"/></svg><i>Geevarghese K Thomas</i></template></li>
+<li class="b k-a" id="awesome-red-team" style="--w:54;--h:236;--bg:#e9b8ae;--fg:#121013;--ac:#eb2820;--fs:20.8"><a class="sp" href="https://github.com/geevarghesekthomas84-sys/awesome-red-team"><b>Awesome Red Team</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a>
+<div class="x"><p class="d">Curated collection of awesome Red Team / Offensive Security resources, tools, techniques, and references.</p><p class="m">Markdown · awesome-list, resources</p><p class="go"><a href="https://github.com/geevarghesekthomas84-sys/awesome-red-team" target="_blank" rel="noreferrer">GitHub</a></p></div><template><b>Awesome Red Team</b><svg viewBox="-3 -3 106 106" aria-hidden="true"><path class="af" d="M8 10l3 -7 3 7 7 .6-5.4 4.6 1.8 7-6.4-4-6.4 4 1.8-7L1 10.6z"/><path class="cf" d="M28 8h68v9h-68z"/><path class="af" d="M8 29l3 -7 3 7 7 .6-5.4 4.6 1.8 7-6.4-4-6.4 4 1.8-7L1 29.6z"/><path class="cf" d="M28 27h50v9h-50z"/><path class="af" d="M8 48l3 -7 3 7 7 .6-5.4 4.6 1.8 7-6.4-4-6.4 4 1.8-7L1 48.6z"/><path class="cf" d="M28 46h62v9h-62z"/><path class="af" d="M8 67l3 -7 3 7 7 .6-5.4 4.6 1.8 7-6.4-4-6.4 4 1.8-7L1 67.6z"/><path class="cf" d="M28 65h40v9h-40z"/><path class="af" d="M8 86l3 -7 3 7 7 .6-5.4 4.6 1.8 7-6.4-4-6.4 4 1.8-7L1 86.6z"/><path class="cf" d="M28 84h56v9h-56z"/></svg><i>Geevarghese K Thomas</i></template></li></ul></section><section class="gr"><h2>Blue Team <span>3</span></h2><ul><li class="b k-d" id="insider-threat-lab" style="--w:68;--h:272;--bg:#1d3fc4;--fg:#f3f1ed;--ac:#ffc917;--fs:12.9"><a class="sp" href="https://github.com/geevarghesekthomas84-sys/insider-threat-detection-lab"><b>Insider Threat Lab</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a>
+<div class="x"><p class="d">Comprehensive Blue Team lab for detecting insider threat breaches using Wazuh, Splunk, and ELK. 50+ custom detection rules mapped to MITRE ATT&amp;CK.</p><p class="m">PowerShell · siem, wazuh, splunk</p><p class="go"><a href="https://github.com/geevarghesekthomas84-sys/insider-threat-detection-lab" target="_blank" rel="noreferrer">GitHub</a></p></div><template><b>Insider Threat Lab</b><img alt="" data-src="/art/lib/c-insider.webp" width="560" height="585"><i>Geevarghese K Thomas</i></template></li>
+<li class="b k-c" id="breach-response" style="--w:56;--h:250;--bg:#0c1c4c;--fg:#f3f1ed;--ac:#7ea2ff;--fs:25.0"><a class="sp" href="https://github.com/geevarghesekthomas84-sys/Insider-Threat-Breach-Response"><b>Breach Response</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a>
+<div class="x"><p class="d">Professional SOC + DFIR project simulating a real-world enterprise insider data breach investigation in a financial organization.</p><p class="m">Docs · soc, dfir, incident-response</p><p class="go"><a href="https://github.com/geevarghesekthomas84-sys/Insider-Threat-Breach-Response" target="_blank" rel="noreferrer">GitHub</a></p></div><template><b>Breach Response</b><svg viewBox="-3 -3 106 106" aria-hidden="true"><path class="cf" d="M14 2H86V98H14Z"/><path class="bf" d="M24 14H60V20H24ZM24 30H76V36H24ZM24 42H48V48H24ZM24 54H76V60H24ZM24 66H66V72H24Z"/><path class="as" d="M44 86L56 74L90 60" /><circle cx="56" cy="46" r="0"/><path class="af" d="M52 42H76V48H52Z"/></svg><i>Geevarghese K Thomas</i></template></li>
+<li class="b k-a" id="php-security-posture" style="--w:52;--h:238;--bg:#a9c0ff;--fg:#121013;--ac:#1d3fc4;--fs:16.8"><a class="sp" href="https://github.com/geevarghesekthomas84-sys/php-security-posture"><b>PHP Security Posture</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a>
+<div class="x"><p class="d">Defensive PHP security posture auditing and CVE verification lab.</p><p class="m">Python · php, audit, cve</p><p class="go"><a href="https://github.com/geevarghesekthomas84-sys/php-security-posture" target="_blank" rel="noreferrer">GitHub</a></p></div><template><b>PHP Security Posture</b><svg viewBox="-3 -3 106 106" aria-hidden="true"><path class="cf" d="M50 2L92 16V50C92 76 72 92 50 99C28 92 8 76 8 50V16Z"/><path class="bs" d="M34 36L20 50L34 64M66 36L80 50L66 64M56 30L44 70"/></svg><i>Geevarghese K Thomas</i></template></li></ul></section><img class="pr pr-lock" src="/art/lib/lock.webp" alt=""></div><div class="sh"><section class="gr"><h2>Simulators <span>6</span></h2><ul><li class="b k-d" id="pinout" style="--w:74;--h:270;--bg:#f3f1ed;--fg:#121013;--ac:#eb2820;--fs:38.3" data-live><a class="sp" href="/projects/pinout.html"><b>Pinout</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a>
+<div class="x"><p class="d">Learn 64 boards and hardware tools in interactive 3D with every chip and pin labelled, then wire them on a 3D workbench, press Run and work through 63 guided missions.</p><p class="m">Three.js · 3d, hardware, workbench, rf</p><p class="go"><a href="/projects/pinout.html">About this project</a><a href="https://pinout.itgg.space" target="_blank" rel="noreferrer">Live site</a></p></div><template><b>Pinout</b><img alt="" data-src="/art/lib/c-pinout.webp" width="560" height="585"><i>Geevarghese K Thomas</i></template></li>
+<li class="b k-f" id="airframe" style="--w:60;--h:250;--bg:#eb2820;--fg:#f3f1ed;--ac:#121013;--fs:32.1" data-live><a class="sp" href="/projects/airframe.html"><b>Airframe</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a>
+<div class="x"><p class="d">Take six kinds of drone apart in interactive 3D: hover any part to see what it does, explode the model and follow the wiring. Then step through 15 proposed ESP32 builds and browse 211 boards that could fly one.</p><p class="m">Three.js · 3d, drones, esp32, hardware</p><p class="go"><a href="/projects/airframe.html">About this project</a><a href="https://airframe.itgg.space" target="_blank" rel="noreferrer">Live site</a></p></div><template><b>Airframe</b><img alt="" data-src="/art/lib/c-airframe.webp" width="560" height="585"><i>Geevarghese K Thomas</i></template></li>
+<li class="b k-b" id="netpulse" style="--w:68;--h:276;--bg:#d9d5cc;--fg:#121013;--ac:#eb2820;--fs:40.8" data-live><a class="sp" href="/projects/netpulse.html"><b>NetPulse</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a>
+<div class="x"><p class="d">Interactive internet protocol visualizer and Packet Tracer-style network simulator in the browser. 39 protocols, an IOS-style CLI, DHCP, VLANs, OSPF/RIP/BGP, 20 labs and 6 languages.</p><p class="m">TypeScript · react, vite, networking, tailwind</p><p class="go"><a href="/projects/netpulse.html">About this project</a><a href="https://netpulse.itgg.space" target="_blank" rel="noreferrer">Live site</a></p></div><template><b>NetPulse</b><img alt="" data-src="/art/lib/c-netpulse.webp" width="560" height="585"><i>Geevarghese K Thomas</i></template></li>
+<li class="b k-a" id="flipper-zero-workshop" style="--w:64;--h:258;--bg:#ff7a1a;--fg:#121013;--ac:#f3f1ed;--fs:17.8" data-live><a class="sp" href="/projects/flipper-zero-workshop.html"><b>Flipper Zero Workshop</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a>
+<div class="x"><p class="d">Free browser-based Flipper Zero simulator: take it apart in 3D and learn how it works in 50 interactive lessons. Unofficial educational project.</p><p class="m">Three.js · 3d, education, flipper-zero, hardware</p><p class="go"><a href="/projects/flipper-zero-workshop.html">About this project</a><a href="https://flipper.itgg.space" target="_blank" rel="noreferrer">Live site</a></p></div><template><b>Flipper Zero Workshop</b><img alt="" data-src="/art/lib/c-flipper.webp" width="560" height="585"><i>Geevarghese K Thomas</i></template></li>
+<li class="b k-c" id="raspberry-pi-5-workshop" style="--w:62;--h:272;--bg:#0d6b45;--fg:#f3f1ed;--ac:#f24e6b;--fs:18.2" data-live><a class="sp" href="/projects/raspberry-pi-5-workshop.html"><b>Raspberry Pi 5 Workshop</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a>
+<div class="x"><p class="d">Free browser-based Raspberry Pi 5 simulator: wire real parts to a 3D Pi 5, run real Python (gpiozero) and build 9 projects in 50 interactive lessons.</p><p class="m">Three.js · 3d, python, gpiozero, electronics</p><p class="go"><a href="/projects/raspberry-pi-5-workshop.html">About this project</a><a href="https://rpi5.itgg.space" target="_blank" rel="noreferrer">Live site</a></p></div><template><b>Raspberry Pi 5 Workshop</b><img alt="" data-src="/art/lib/c-rpi5.webp" width="560" height="585"><i>Geevarghese K Thomas</i></template></li>
+<li class="b k-e" id="esp32-workshop" style="--w:56;--h:240;--bg:#121013;--fg:#f3f1ed;--ac:#eb2820;--fs:14.1" data-live><a class="sp" href="/projects/esp32-workshop.html"><b>ESP32 Workshop</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a>
+<div class="x"><p class="d">Interactive lessons on microcontrollers, circuits, sensors, displays, motors, wireless communication and IoT security. Each lesson pairs a 3D ESP32 workspace with a guide and an experiment.</p><p class="m">Three.js · 3d, iot, esp32, education</p><p class="go"><a href="/projects/esp32-workshop.html">About this project</a><a href="https://esp32.itgg.space" target="_blank" rel="noreferrer">Live site</a></p></div><template><b>ESP32 Workshop</b><img alt="" data-src="/art/lib/c-esp32.webp" width="560" height="585"><i>Geevarghese K Thomas</i></template></li></ul></section><section class="gr"><h2>Creative <span>2</span></h2><ul><li class="b k-d" id="one-piece-itgg" style="--w:62;--h:262;--bg:#e5511d;--fg:#f3f1ed;--ac:#121013;--fs:15.8" data-live><a class="sp" href="https://onepiece.itgg.space"><b>One Piece ITGG</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a>
+<div class="x"><p class="d">Interactive One Piece fan site: swipe through all 10 Straw Hat crew members with wanted posters and bounties, combat dossiers, signature moves, a poster gallery and a character theme-song jukebox.</p><p class="m">JavaScript · anime, interactive, audio</p><p class="go"><a href="https://onepiece.itgg.space" target="_blank" rel="noreferrer">Live site</a></p></div><template><b>One Piece ITGG</b><img alt="" data-src="/art/lib/c-onepiece.webp" width="560" height="585"><i>Geevarghese K Thomas</i></template></li>
+<li class="b k-f" id="goku-pet" style="--w:56;--h:240;--bg:#ffa31a;--fg:#121013;--ac:#f3f1ed;--fs:30.4"><a class="sp" href="https://github.com/geevarghesekthomas84-sys/goku-pet"><b>Goku Pet</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a>
+<div class="x"><p class="d">Animated Goku companion for ChatGPT Pets: flies where you drag him, turns Super Saiyan during work and fires a Kamehameha on review. 73 hand-built sprite frames with a pixel-checked rebuild script.</p><p class="m">Python · sprites, animation, chatgpt-pets</p><p class="go"><a href="https://github.com/geevarghesekthomas84-sys/goku-pet" target="_blank" rel="noreferrer">GitHub</a></p></div><template><b>Goku Pet</b><svg viewBox="-3 -3 106 106" aria-hidden="true"><circle cx="50" cy="50" r="22" class="af"/><path class="cf" transform="rotate(0.0 50 50)" d="M47.500 22L50 9L52.500 22Z"/><path class="cf" transform="rotate(22.5 50 50)" d="M47.500 20L50 -2L52.500 20Z"/><path class="cf" transform="rotate(45.0 50 50)" d="M47.500 22L50 9L52.500 22Z"/><path class="cf" transform="rotate(67.5 50 50)" d="M47.500 20L50 -2L52.500 20Z"/><path class="cf" transform="rotate(90.0 50 50)" d="M47.500 22L50 9L52.500 22Z"/><path class="cf" transform="rotate(112.5 50 50)" d="M47.500 20L50 -2L52.500 20Z"/><path class="cf" transform="rotate(135.0 50 50)" d="M47.500 22L50 9L52.500 22Z"/><path class="cf" transform="rotate(157.5 50 50)" d="M47.500 20L50 -2L52.500 20Z"/><path class="cf" transform="rotate(180.0 50 50)" d="M47.500 22L50 9L52.500 22Z"/><path class="cf" transform="rotate(202.5 50 50)" d="M47.500 20L50 -2L52.500 20Z"/><path class="cf" transform="rotate(225.0 50 50)" d="M47.500 22L50 9L52.500 22Z"/><path class="cf" transform="rotate(247.5 50 50)" d="M47.500 20L50 -2L52.500 20Z"/><path class="cf" transform="rotate(270.0 50 50)" d="M47.500 22L50 9L52.500 22Z"/><path class="cf" transform="rotate(292.5 50 50)" d="M47.500 20L50 -2L52.500 20Z"/><path class="cf" transform="rotate(315.0 50 50)" d="M47.500 22L50 9L52.500 22Z"/><path class="cf" transform="rotate(337.5 50 50)" d="M47.500 20L50 -2L52.500 20Z"/></svg><i>Geevarghese K Thomas</i></template></li></ul></section><img class="pr pr-radio" src="/art/lib/radio.webp" alt=""></div><div class="sh"><section class="gr"><h2>AI <span>5</span></h2><ul><li class="b k-b" id="gria-ai" style="--w:66;--h:268;--bg:#c8ff4a;--fg:#121013;--ac:#121013;--fs:39.6"><a class="sp" href="/projects/gria-ai.html"><b>Gria-AI</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a>
+<div class="x"><p class="d">100% private Android AI chat app powered by local LLMs. On-device Gemma inference at 40 tok/s, voice assistant, biometric vault, live hardware telemetry.</p><p class="m">Kotlin · android, llm, privacy</p><p class="go"><a href="/projects/gria-ai.html">About this project</a><a href="https://github.com/geevarghesekthomas84-sys/Gria-AI" target="_blank" rel="noreferrer">GitHub</a></p></div><template><b>Gria-AI</b><img alt="" data-src="/art/lib/c-gria-ai.webp" width="560" height="585"><i>Geevarghese K Thomas</i></template></li>
+<li class="b k-e" id="gg-skill" style="--w:54;--h:246;--bg:#121013;--fg:#c8ff4a;--ac:#c8ff4a;--fs:25.5"><a class="sp" href="https://github.com/geevarghesekthomas84-sys/gg-skill"><b>GG Skill</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a>
+<div class="x"><p class="d">Open-source agent skills for Codex, Antigravity and Claude Code: 4 core skills (plan, build, debug, review) up to 1,040 across 172 engineering topics, with focused install profiles and offline search.</p><p class="m">JavaScript · agent-skills, claude-code, codex, cli</p><p class="go"><a href="https://github.com/geevarghesekthomas84-sys/gg-skill" target="_blank" rel="noreferrer">GitHub</a></p></div><template><b>GG Skill</b><svg viewBox="-3 -3 106 106" aria-hidden="true"><rect x="1" y="1" width="7" height="7" class="ln"/><rect x="11" y="1" width="7" height="7" class="ln"/><rect x="21" y="1" width="7" height="7" class="ln"/><rect x="31" y="1" width="7" height="7" class="ln"/><rect x="41" y="1" width="7" height="7" class="ln"/><rect x="51" y="1" width="7" height="7" class="ln"/><rect x="61" y="1" width="7" height="7" class="ln"/><rect x="71" y="1" width="7" height="7" class="ln"/><rect x="81" y="1" width="7" height="7" class="ln"/><rect x="91" y="1" width="7" height="7" class="ln"/><rect x="1" y="11" width="7" height="7" class="ln"/><rect x="11" y="11" width="7" height="7" class="ln"/><rect x="21" y="11" width="7" height="7" class="ln"/><rect x="31" y="11" width="7" height="7" class="ln"/><rect x="41" y="11" width="7" height="7" class="ln"/><rect x="51" y="11" width="7" height="7" class="ln"/><rect x="61" y="11" width="7" height="7" class="ln"/><rect x="71" y="11" width="7" height="7" class="ln"/><rect x="81" y="11" width="7" height="7" class="ln"/><rect x="91" y="11" width="7" height="7" class="ln"/><rect x="1" y="21" width="7" height="7" class="ln"/><rect x="11" y="21" width="7" height="7" class="ln"/><rect x="21" y="21" width="7" height="7" class="ln"/><rect x="31" y="21" width="7" height="7" class="ln"/><rect x="41" y="21" width="7" height="7" class="ln"/><rect x="51" y="21" width="7" height="7" class="ln"/><rect x="61" y="21" width="7" height="7" class="ln"/><rect x="71" y="21" width="7" height="7" class="ln"/><rect x="81" y="21" width="7" height="7" class="ln"/><rect x="91" y="21" width="7" height="7" class="ln"/><rect x="1" y="31" width="7" height="7" class="ln"/><rect x="11" y="31" width="7" height="7" class="ln"/><rect x="21" y="31" width="7" height="7" class="ln"/><rect x="31" y="31" width="7" height="7" class="ln"/><rect x="41" y="31" width="7" height="7" class="ln"/><rect x="51" y="31" width="7" height="7" class="ln"/><rect x="61" y="31" width="7" height="7" class="ln"/><rect x="71" y="31" width="7" height="7" class="ln"/><rect x="81" y="31" width="7" height="7" class="ln"/><rect x="91" y="31" width="7" height="7" class="ln"/><rect x="1" y="41" width="7" height="7" class="ln"/><rect x="11" y="41" width="7" height="7" class="ln"/><rect x="21" y="41" width="7" height="7" class="ln"/><rect x="31" y="41" width="7" height="7" class="ln"/><rect x="41" y="41" width="7" height="7" class="cf"/><rect x="51" y="41" width="7" height="7" class="cf"/><rect x="61" y="41" width="7" height="7" class="ln"/><rect x="71" y="41" width="7" height="7" class="ln"/><rect x="81" y="41" width="7" height="7" class="ln"/><rect x="91" y="41" width="7" height="7" class="ln"/><rect x="1" y="51" width="7" height="7" class="ln"/><rect x="11" y="51" width="7" height="7" class="ln"/><rect x="21" y="51" width="7" height="7" class="ln"/><rect x="31" y="51" width="7" height="7" class="ln"/><rect x="41" y="51" width="7" height="7" class="cf"/><rect x="51" y="51" width="7" height="7" class="cf"/><rect x="61" y="51" width="7" height="7" class="ln"/><rect x="71" y="51" width="7" height="7" class="ln"/><rect x="81" y="51" width="7" height="7" class="ln"/><rect x="91" y="51" width="7" height="7" class="ln"/><rect x="1" y="61" width="7" height="7" class="ln"/><rect x="11" y="61" width="7" height="7" class="ln"/><rect x="21" y="61" width="7" height="7" class="ln"/><rect x="31" y="61" width="7" height="7" class="ln"/><rect x="41" y="61" width="7" height="7" class="ln"/><rect x="51" y="61" width="7" height="7" class="ln"/><rect x="61" y="61" width="7" height="7" class="ln"/><rect x="71" y="61" width="7" height="7" class="ln"/><rect x="81" y="61" width="7" height="7" class="ln"/><rect x="91" y="61" width="7" height="7" class="ln"/><rect x="1" y="71" width="7" height="7" class="ln"/><rect x="11" y="71" width="7" height="7" class="ln"/><rect x="21" y="71" width="7" height="7" class="ln"/><rect x="31" y="71" width="7" height="7" class="ln"/><rect x="41" y="71" width="7" height="7" class="ln"/><rect x="51" y="71" width="7" height="7" class="ln"/><rect x="61" y="71" width="7" height="7" class="ln"/><rect x="71" y="71" width="7" height="7" class="ln"/><rect x="81" y="71" width="7" height="7" class="ln"/><rect x="91" y="71" width="7" height="7" class="ln"/><rect x="1" y="81" width="7" height="7" class="ln"/><rect x="11" y="81" width="7" height="7" class="ln"/><rect x="21" y="81" width="7" height="7" class="ln"/><rect x="31" y="81" width="7" height="7" class="ln"/><rect x="41" y="81" width="7" height="7" class="ln"/><rect x="51" y="81" width="7" height="7" class="ln"/><rect x="61" y="81" width="7" height="7" class="ln"/><rect x="71" y="81" width="7" height="7" class="ln"/><rect x="81" y="81" width="7" height="7" class="ln"/><rect x="91" y="81" width="7" height="7" class="ln"/><rect x="1" y="91" width="7" height="7" class="ln"/><rect x="11" y="91" width="7" height="7" class="ln"/><rect x="21" y="91" width="7" height="7" class="ln"/><rect x="31" y="91" width="7" height="7" class="ln"/><rect x="41" y="91" width="7" height="7" class="ln"/><rect x="51" y="91" width="7" height="7" class="ln"/><rect x="61" y="91" width="7" height="7" class="ln"/><rect x="71" y="91" width="7" height="7" class="ln"/><rect x="81" y="91" width="7" height="7" class="ln"/><rect x="91" y="91" width="7" height="7" class="ln"/></svg><i>Geevarghese K Thomas</i></template></li>
+<li class="b k-c" id="portable-offline-llm" style="--w:58;--h:260;--bg:#33401a;--fg:#c8ff4a;--ac:#c8ff4a;--fs:19.8"><a class="sp" href="https://github.com/geevarghesekthomas84-sys/Portable-Offline-LLM"><b>Portable Offline LLM</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a>
+<div class="x"><p class="d">Run a fully private, offline AI assistant from a USB flash drive — no installation, no internet, no admin rights required.</p><p class="m">Batch · llamafile, usb, offline</p><p class="go"><a href="https://github.com/geevarghesekthomas84-sys/Portable-Offline-LLM" target="_blank" rel="noreferrer">GitHub</a></p></div><template><b>Portable Offline LLM</b><svg viewBox="-3 -3 106 106" aria-hidden="true"><rect x="28" y="34" width="44" height="62" rx="5" class="cf"/><path class="ln t" d="M36 34V6H64V34M45 15V23M55 15V23"/><path class="bf" d="M38 48H62V68H51L43 77V68H38Z"/></svg><i>Geevarghese K Thomas</i></template></li>
+<li class="b k-f" id="slashframe" style="--w:48;--h:232;--bg:#f3f1ed;--fg:#121013;--ac:#79b51c;--fs:23.3"><a class="sp" href="https://github.com/geevarghesekthomas84-sys/image-style-skill"><b>SlashFrame</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a>
+<div class="x"><p class="d">403 slash commands that turn a short idea into a finished AI image prompt. Works with Claude, ChatGPT, Gemini, Midjourney, Flux, and more.</p><p class="m">Python · ai-art, prompts, claude</p><p class="go"><a href="https://github.com/geevarghesekthomas84-sys/image-style-skill" target="_blank" rel="noreferrer">GitHub</a></p></div><template><b>SlashFrame</b><svg viewBox="-3 -3 106 106" aria-hidden="true"><rect x="5" y="12" width="90" height="76" class="ln t"/><path class="af" d="M56 0H76L44 100H24Z"/></svg><i>Geevarghese K Thomas</i></template></li>
+<li class="b k-a" id="android-ai-engineering" style="--w:60;--h:254;--bg:#94c93a;--fg:#121013;--ac:#f3f1ed;--fs:16.6"><a class="sp" href="https://github.com/geevarghesekthomas84-sys/android-ai-engineering-system"><b>Android AI Engineering</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a>
+<div class="x"><p class="d">14 AI engineering skills for Android development — UI/UX, frontend, testing, security, backend, DevOps, and AI integration.</p><p class="m">Kotlin · android, engineering, compose</p><p class="go"><a href="https://github.com/geevarghesekthomas84-sys/android-ai-engineering-system" target="_blank" rel="noreferrer">GitHub</a></p></div><template><b>Android AI Engineering</b><svg viewBox="-3 -3 106 106" aria-hidden="true"><path class="cf" d="M8 78a42 42 0 0 1 84 0z"/><path class="ln t" d="M28 42L17 22M72 42L83 22"/><circle cx="33" cy="61" r="5" class="bf"/><circle cx="67" cy="61" r="5" class="bf"/><rect x="8.0" y="86" width="4" height="9" class="cf"/><rect x="14.1" y="86" width="4" height="9" class="cf"/><rect x="20.2" y="86" width="4" height="9" class="cf"/><rect x="26.3" y="86" width="4" height="9" class="cf"/><rect x="32.4" y="86" width="4" height="9" class="cf"/><rect x="38.5" y="86" width="4" height="9" class="cf"/><rect x="44.6" y="86" width="4" height="9" class="cf"/><rect x="50.7" y="86" width="4" height="9" class="cf"/><rect x="56.8" y="86" width="4" height="9" class="cf"/><rect x="62.9" y="86" width="4" height="9" class="cf"/><rect x="69.0" y="86" width="4" height="9" class="cf"/><rect x="75.1" y="86" width="4" height="9" class="cf"/><rect x="81.2" y="86" width="4" height="9" class="cf"/><rect x="87.3" y="86" width="4" height="9" class="cf"/></svg><i>Geevarghese K Thomas</i></template></li></ul></section><section class="gr"><h2>Tools <span>5</span></h2><ul><li class="b k-f" id="material-atlas" style="--w:66;--h:258;--bg:#ffc917;--fg:#121013;--ac:#f3f1ed;--fs:19.1" data-live><a class="sp" href="/projects/material-atlas.html"><b>Material Atlas</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a>
+<div class="x"><p class="d">Search classic Material Icons, selected Material Symbols, and original SVGs. Compare styles and download SVG or PNG.</p><p class="m">JavaScript · icons, svg, material-design, github-pages</p><p class="go"><a href="/projects/material-atlas.html">About this project</a><a href="https://material.itgg.space" target="_blank" rel="noreferrer">Live site</a></p></div><template><b>Material Atlas</b><img alt="" data-src="/art/lib/c-material.webp" width="560" height="585"><i>Geevarghese K Thomas</i></template></li>
+<li class="b k-b" id="cyberforge" style="--w:74;--h:276;--bg:#121013;--fg:#ffc917;--ac:#ffc917;--fs:35.0"><a class="sp" href="/projects/cyberforge.html"><b>CyberForge</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a>
+<div class="x"><p class="d">1,100-line zero-dependency cybersecurity Swiss army knife. Hash cracking, encoding, XOR cipher, password auditing, file forensics, log analysis, and file integrity monitoring.</p><p class="m">Python · hash, forensics, single-file</p><p class="go"><a href="/projects/cyberforge.html">About this project</a><a href="https://github.com/geevarghesekthomas84-sys/geevarghesekthomas84-sys/blob/main/gists/cyberforge.py" target="_blank" rel="noreferrer">GitHub</a></p></div><template><b>CyberForge</b><img alt="" data-src="/art/lib/c-cyberforge.webp" width="560" height="585"><i>Geevarghese K Thomas</i></template></li>
+<li class="b k-e" id="dynamic-island" style="--w:52;--h:240;--bg:#f3f1ed;--fg:#121013;--ac:#ffc917;--fs:14.1"><a class="sp" href="https://github.com/geevarghesekthomas84-sys/dynamic-island-cross"><b>Dynamic Island</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a>
+<div class="x"><p class="d">A Dynamic Island for your desktop: now playing, notifications, volume and charging in a floating pill. Tauri, Rust and React for Windows, macOS and Linux.</p><p class="m">TypeScript · tauri, rust, react, desktop</p><p class="go"><a href="https://github.com/geevarghesekthomas84-sys/dynamic-island-cross" target="_blank" rel="noreferrer">GitHub</a></p></div><template><b>Dynamic Island</b><svg viewBox="-3 -3 106 106" aria-hidden="true"><rect x="2" y="4" width="96" height="92" rx="9" class="ln t"/><rect x="25" y="13" width="50" height="17" rx="8.5" class="cf"/><circle cx="66" cy="21.500" r="4" class="af"/><rect x="33.0" y="19.5" width="2.400" height="4" class="af"/><rect x="37.5" y="16.5" width="2.400" height="10" class="af"/><rect x="42.0" y="18.5" width="2.400" height="6" class="af"/><rect x="46.5" y="15.5" width="2.400" height="12" class="af"/><rect x="51.0" y="19.5" width="2.400" height="4" class="af"/></svg><i>Geevarghese K Thomas</i></template></li>
+<li class="b k-c" id="locallens" style="--w:50;--h:250;--bg:#8a6a10;--fg:#f3f1ed;--ac:#121013;--fs:30.0"><a class="sp" href="https://github.com/geevarghesekthomas84-sys/LocalLens"><b>LocalLens</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a>
+<div class="x"><p class="d">High-performance local file search engine built with Node.js, SQLite FTS5, and Worker Threads.</p><p class="m">JavaScript · nodejs, sqlite, search</p><p class="go"><a href="https://github.com/geevarghesekthomas84-sys/LocalLens" target="_blank" rel="noreferrer">GitHub</a></p></div><template><b>LocalLens</b><svg viewBox="-3 -3 106 106" aria-hidden="true"><path class="ln" d="M2 10H90"/><path class="ln" d="M2 23H70"/><path class="ln" d="M2 36H96"/><path class="ln" d="M2 49H80"/><path class="ln" d="M2 62H60"/><path class="ln" d="M2 75H92"/><path class="ln" d="M2 88H74"/><circle cx="46" cy="44" r="27" class="af"/><circle cx="46" cy="44" r="27" class="ln t"/><path class="ln t" d="M66 64L95 94M32 44H60"/></svg><i>Geevarghese K Thomas</i></template></li>
+<li class="b k-d" id="apexbank" style="--w:60;--h:268;--bg:#ffe48a;--fg:#121013;--ac:#121013;--fs:28.4"><a class="sp" href="https://github.com/geevarghesekthomas84-sys/apexbank"><b>ApexBank</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a>
+<div class="x"><p class="d">Full-stack digital banking platform with real-time fraud detection, multi-currency accounts, and glassmorphism UI.</p><p class="m">TypeScript · banking, fraud-detection, fullstack</p><p class="go"><a href="https://github.com/geevarghesekthomas84-sys/apexbank" target="_blank" rel="noreferrer">GitHub</a></p></div><template><b>ApexBank</b><svg viewBox="-3 -3 106 106" aria-hidden="true"><path class="cf" d="M50 4L98 38H2Z"/><rect x="10.0" y="46" width="12" height="36" class="cf"/><rect x="32.6" y="46" width="12" height="36" class="cf"/><rect x="55.2" y="46" width="12" height="36" class="cf"/><rect x="77.8" y="46" width="12" height="36" class="cf"/><rect x="2" y="88" width="96" height="10" class="cf"/></svg><i>Geevarghese K Thomas</i></template></li></ul></section></div></div>
     </div>
-
-    <div class="strip" aria-hidden="true"><div><img src="/art/gg-tag.svg" alt="" width="170" height="70"><img src="/art/gg-tag.svg" alt="" width="170" height="70"><img src="/art/gg-tag.svg" alt="" width="170" height="70"><img src="/art/gg-tag.svg" alt="" width="170" height="70"><img src="/art/gg-tag.svg" alt="" width="170" height="70"><img src="/art/gg-tag.svg" alt="" width="170" height="70"><img src="/art/gg-tag.svg" alt="" width="170" height="70"><img src="/art/gg-tag.svg" alt="" width="170" height="70"><img src="/art/gg-tag.svg" alt="" width="170" height="70"><img src="/art/gg-tag.svg" alt="" width="170" height="70"><img src="/art/gg-tag.svg" alt="" width="170" height="70"><img src="/art/gg-tag.svg" alt="" width="170" height="70"><img src="/art/gg-tag.svg" alt="" width="170" height="70"><img src="/art/gg-tag.svg" alt="" width="170" height="70"><img src="/art/gg-tag.svg" alt="" width="170" height="70"><img src="/art/gg-tag.svg" alt="" width="170" height="70"><img src="/art/gg-tag.svg" alt="" width="170" height="70"><img src="/art/gg-tag.svg" alt="" width="170" height="70"><img src="/art/gg-tag.svg" alt="" width="170" height="70"><img src="/art/gg-tag.svg" alt="" width="170" height="70"><img src="/art/gg-tag.svg" alt="" width="170" height="70"><img src="/art/gg-tag.svg" alt="" width="170" height="70"><img src="/art/gg-tag.svg" alt="" width="170" height="70"><img src="/art/gg-tag.svg" alt="" width="170" height="70"></div></div>
-
-    <div class="filters" id="filters"></div>
-    <div class="grid" id="grid"></div>
   </main>
-
-  <footer><span>© 2026 Geevarghese K Thomas</span><a href="/" style="color:inherit">Home</a></footer>
-
-<script>
-const P=[
-  {n:"RedPilot",u:"https://github.com/geevarghesekthomas84-sys/redpilot",p:"/projects/redpilot.html",d:"AI-orchestrated offensive security framework. Automated recon, CVE mapping, exploit POC generation & remediation. CLI, API, MCP, and dashboard.",l:"Python",c:"Red Team",t:["ai","pentesting","cli","mcp"],f:1,live:1},
-  {n:"Gria-AI",u:"https://github.com/geevarghesekthomas84-sys/Gria-AI",p:"/projects/gria-ai.html",d:"100% private Android AI chat app powered by local LLMs. On-device Gemma inference at 40 tok/s, voice assistant, biometric vault, live hardware telemetry.",l:"Kotlin",c:"AI",t:["android","llm","privacy"],f:2},
-  {n:"NetPulse",u:"https://netpulse.itgg.space",p:"/projects/netpulse.html",d:"Interactive internet protocol visualizer and Packet Tracer-style network simulator in the browser. 39 protocols, an IOS-style CLI, DHCP, VLANs, OSPF/RIP/BGP, 20 labs and 6 languages.",l:"TypeScript",c:"Simulators",t:["react","vite","networking","tailwind"],f:2.1,live:1},
-  {n:"Flipper Zero Workshop",u:"https://flipper.itgg.space",p:"/projects/flipper-zero-workshop.html",d:"Free browser-based Flipper Zero simulator: take it apart in 3D and learn how it works in 50 interactive lessons. Unofficial educational project.",l:"Three.js",c:"Simulators",t:["3d","education","flipper-zero","hardware"],f:2.2,live:1},
-  {n:"Raspberry Pi 5 Workshop",u:"https://rpi5.itgg.space",p:"/projects/raspberry-pi-5-workshop.html",d:"Free browser-based Raspberry Pi 5 simulator: wire real parts to a 3D Pi 5, run real Python (gpiozero) and build 9 projects in 50 interactive lessons.",l:"Three.js",c:"Simulators",t:["3d","python","gpiozero","electronics"],f:2.3,live:1},
-  {n:"ESP32 Workshop",u:"https://esp32.itgg.space",p:"/projects/esp32-workshop.html",d:"Interactive lessons on microcontrollers, circuits, sensors, displays, motors, wireless communication and IoT security. Each lesson pairs a 3D ESP32 workspace with a guide and an experiment.",l:"Three.js",c:"Simulators",t:["3d","iot","esp32","education"],f:2.4,live:1},
-  {n:"Material Atlas",u:"https://material.itgg.space",p:"/projects/material-atlas.html",d:"Search classic Material Icons, selected Material Symbols, and original SVGs. Compare styles and download SVG or PNG.",l:"JavaScript",c:"Tools",t:["icons","svg","material-design","github-pages"],f:2.5,live:1},
-  {n:"Pinout",u:"https://pinout.itgg.space",p:"/projects/pinout.html",d:"Learn 64 boards and hardware tools in interactive 3D with every chip and pin labelled, then wire them on a 3D workbench, press Run and work through 63 guided missions.",l:"Three.js",c:"Simulators",t:["3d","hardware","workbench","rf"],f:0.5,live:1},
-  {n:"Airframe",u:"https://airframe.itgg.space",p:"/projects/airframe.html",d:"Take six kinds of drone apart in interactive 3D: hover any part to see what it does, explode the model and follow the wiring. Then step through 15 proposed ESP32 builds and browse 211 boards that could fly one.",l:"Three.js",c:"Simulators",t:["3d","drones","esp32","hardware"],f:0.6,live:1},
-  {n:"GG Suite",u:"https://github.com/geevarghesekthomas84-sys/gg-suite-ai",p:"/projects/gg-suite.html",d:"Free, open-source web security testing suite on the ZAP engine: intercepting proxy, crawl-and-audit scanner with logged-in scans, Repeater, Intruder, Sequencer, Collaborator, a full logger, an AI assistant and an MCP server.",l:"Java",c:"Red Team",t:["web-security","proxy","zap","pentest"],f:0.55},
-  {n:"GG Skill",u:"https://github.com/geevarghesekthomas84-sys/gg-skill",d:"Open-source agent skills for Codex, Antigravity and Claude Code: 4 core skills (plan, build, debug, review) up to 1,040 across 172 engineering topics, with focused install profiles and offline search.",l:"JavaScript",c:"AI",t:["agent-skills","claude-code","codex","cli"],f:2.7},
-  {n:"Goku Pet",u:"https://github.com/geevarghesekthomas84-sys/goku-pet",d:"Animated Goku companion for ChatGPT Pets: flies where you drag him, turns Super Saiyan during work and fires a Kamehameha on review. 73 hand-built sprite frames with a pixel-checked rebuild script.",l:"Python",c:"Creative",t:["sprites","animation","chatgpt-pets"],f:2.65},
-  {n:"One Piece ITGG",u:"https://onepiece.itgg.space",d:"Interactive One Piece fan site: swipe through all 10 Straw Hat crew members with wanted posters and bounties, combat dossiers, signature moves, a poster gallery and a character theme-song jukebox.",l:"JavaScript",c:"Creative",t:["anime","interactive","audio"],f:2.6,live:1},
-  {n:"CyberForge",u:"https://github.com/geevarghesekthomas84-sys/geevarghesekthomas84-sys/blob/main/gists/cyberforge.py",p:"/projects/cyberforge.html",d:"1,100-line zero-dependency cybersecurity Swiss army knife. Hash cracking, encoding, XOR cipher, password auditing, file forensics, log analysis, and file integrity monitoring.",l:"Python",c:"Tools",t:["hash","forensics","single-file"],f:3},
-  {n:"Recon Blade",u:"https://github.com/geevarghesekthomas84-sys/geevarghesekthomas84-sys/blob/main/gists/recon_blade.py",d:"All-in-one offensive recon multi-tool. Port scanning, HTTP header auditing, subdomain enumeration, DNS records, WHOIS, and tech fingerprinting with HTML report export.",l:"Python",c:"Red Team",t:["recon","scanning","osint"],f:4},
-  {n:"GhostKit",u:"https://github.com/geevarghesekthomas84-sys/GhostKit",p:"/projects/ghostkit.html",d:"Portable cybersecurity suite for USB deployment — AI-assisted network auditing, web vulnerability scanning, packet analysis, and an offline AI Security Assistant.",l:"Python",c:"Red Team",t:["nmap","nuclei","usb","portable"],f:5},
-  {n:"Insider Threat Lab",u:"https://github.com/geevarghesekthomas84-sys/insider-threat-detection-lab",d:"Comprehensive Blue Team lab for detecting insider threat breaches using Wazuh, Splunk, and ELK. 50+ custom detection rules mapped to MITRE ATT&CK.",l:"PowerShell",c:"Blue Team",t:["siem","wazuh","splunk"],f:6},
-  {n:"Dynamic Island",u:"https://github.com/geevarghesekthomas84-sys/dynamic-island-cross",d:"A Dynamic Island for your desktop: now playing, notifications, volume and charging in a floating pill. Tauri, Rust and React for Windows, macOS and Linux.",l:"TypeScript",c:"Tools",t:["tauri","rust","react","desktop"],f:8},
-  {n:"PortSight",u:"https://github.com/geevarghesekthomas84-sys/PortSight",d:"High-performance, multithreaded TCP port scanner with service detection and differential scan comparison.",l:"Python",c:"Red Team",t:["networking","scanner","threads"],f:9},
-  {n:"Portable Offline LLM",u:"https://github.com/geevarghesekthomas84-sys/Portable-Offline-LLM",d:"Run a fully private, offline AI assistant from a USB flash drive — no installation, no internet, no admin rights required.",l:"Batch",c:"AI",t:["llamafile","usb","offline"],f:10},
-  {n:"Breach Response",u:"https://github.com/geevarghesekthomas84-sys/Insider-Threat-Breach-Response",d:"Professional SOC + DFIR project simulating a real-world enterprise insider data breach investigation in a financial organization.",l:"Docs",c:"Blue Team",t:["soc","dfir","incident-response"],f:11},
-  {n:"Reverse Shell Gen",u:"https://github.com/geevarghesekthomas84-sys/reverse-shell-generator",d:"Web-based reverse shell payload generator. Supports Bash, Python, PowerShell, PHP, Ruby, Perl, Netcat. One-click copy with dark hacker UI.",l:"HTML",c:"Red Team",t:["payloads","pentesting","web"],f:12},
-  {n:"LocalLens",u:"https://github.com/geevarghesekthomas84-sys/LocalLens",d:"High-performance local file search engine built with Node.js, SQLite FTS5, and Worker Threads.",l:"JavaScript",c:"Tools",t:["nodejs","sqlite","search"],f:13},
-  {n:"PHP Security Posture",u:"https://github.com/geevarghesekthomas84-sys/php-security-posture",d:"Defensive PHP security posture auditing and CVE verification lab.",l:"Python",c:"Blue Team",t:["php","audit","cve"],f:14},
-  {n:"Awesome Red Team",u:"https://github.com/geevarghesekthomas84-sys/awesome-red-team",d:"Curated collection of awesome Red Team / Offensive Security resources, tools, techniques, and references.",l:"Markdown",c:"Red Team",t:["awesome-list","resources"],f:15},
-  {n:"ApexBank",u:"https://github.com/geevarghesekthomas84-sys/apexbank",d:"Full-stack digital banking platform with real-time fraud detection, multi-currency accounts, and glassmorphism UI.",l:"TypeScript",c:"Tools",t:["banking","fraud-detection","fullstack"],f:16},
-  {n:"SlashFrame",u:"https://github.com/geevarghesekthomas84-sys/image-style-skill",d:"403 slash commands that turn a short idea into a finished AI image prompt. Works with Claude, ChatGPT, Gemini, Midjourney, Flux, and more.",l:"Python",c:"AI",t:["ai-art","prompts","claude"],f:17},
-  {n:"Android AI Engineering",u:"https://github.com/geevarghesekthomas84-sys/android-ai-engineering-system",d:"14 AI engineering skills for Android development — UI/UX, frontend, testing, security, backend, DevOps, and AI integration.",l:"Kotlin",c:"AI",t:["android","engineering","compose"],f:18}
-];
-
-const cats=["All","Red Team","Blue Team","AI","Tools","Simulators","Creative"];
-let active="All";
-
-const grid=document.getElementById('grid');
-const filtersEl=document.getElementById('filters');
-const searchEl=document.getElementById('search');
-const clearBtn=document.getElementById('clearBtn');
-const heroCount=document.getElementById('heroCount');
-
-function buildFilters(){
-  filtersEl.innerHTML='';
-  cats.forEach(c=>{
-    const count=c==='All'?P.length:P.filter(p=>p.c===c).length;
-    const b=document.createElement('button');
-    b.className='filter'+(active===c?' active':'');
-    b.innerHTML=c+'<span class="n">'+count+'</span>';
-    b.onclick=()=>{active=c;buildFilters();render()};
-    filtersEl.appendChild(b);
-  });
-}
-
-function render(){
-  const q=searchEl.value.toLowerCase().trim();
-  let list=P.filter(p=>{
-    if(active!=='All'&&p.c!==active)return false;
-    if(!q)return true;
-    return p.n.toLowerCase().includes(q)||p.d.toLowerCase().includes(q)||p.l.toLowerCase().includes(q)||p.c.toLowerCase().includes(q)||p.t.some(t=>t.includes(q));
-  });
-  list.sort((a,b)=>a.f-b.f);
-
-  heroCount.innerHTML='Showing <b>'+list.length+'</b> of '+P.length+' projects';
-  clearBtn.classList.toggle('show',q.length>0);
-
-  if(!list.length){
-    grid.innerHTML='<div class="empty"><p class="empty-q">No projects found</p><p class="empty-sub">Try a different search term or filter.</p></div>';
-    return;
-  }
-
-  grid.innerHTML=list.map((p,i)=>{
-    const href=p.p||p.u;const ext=p.p?'':' target="_blank" rel="noreferrer"';
-    return `<a class="card" href="${href}"${ext} style="animation-delay:${i*40}ms">
-      <div class="card-head">
-        <div>
-          <div class="card-name">${hl(p.n,q)}</div>
-          <div class="card-cat">${p.c}</div>
-        </div>
-      </div>
-      <div class="card-desc">${hl(p.d,q)}</div>
-      <div class="card-foot">
-        <div class="card-tags">${p.live?'<span class="tag live">live demo</span>':''}${p.t.slice(0,p.live?2:3).map(t=>'<span class="tag">'+t+'</span>').join('')}</div>
-        <span class="card-lang">${p.l}</span>
-        <span class="card-arrow">→</span>
-      </div>
-    </a>`;
-  }).join('');
-}
-
-function hl(text,q){
-  if(!q)return text;
-  const re=new RegExp('('+q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','gi');
-  return text.replace(re,'<span class="hl">$1</span>');
-}
-
-searchEl.addEventListener('input',render);
-clearBtn.addEventListener('click',()=>{searchEl.value='';render();searchEl.focus()});
-
-buildFilters();
-render();
-</script>
+  <footer><span>© 2026 Geevarghese K Thomas</span><a href="/">Home</a></footer>
+  <script src="/library.js?v=1" defer></script>
   <script src="/menu.js?v=5" defer></script>
 </body>
 </html>
