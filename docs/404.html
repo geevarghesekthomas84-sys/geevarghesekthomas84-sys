@@ -25,12 +25,38 @@
     .nav nav a:hover,.pill:hover{border-color:var(--lime);color:var(--lime);background:rgba(235,40,32,.06)}
 
     main{flex:1;position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:10px 6vw 50px;overflow:hidden}
-    .lock404{width:min(260px,26vh);height:auto;margin-bottom:-30px}
+    .lock404{position:relative;isolation:isolate;width:min(260px,26vh);aspect-ratio:1;margin-bottom:-30px}.lock404 img{display:block;width:100%;height:auto}
+    .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+    .dial{display:block;white-space:nowrap}.dial b,.dial i{display:inline-block;font:inherit}
     h1{font:800 clamp(130px,min(26vw,36vh),340px)/.78 var(--display);letter-spacing:-.05em;color:var(--lime);margin:0}
     .msg{font-size:19px;line-height:1.5;max-width:420px;margin:38px 0 28px}
     .home-link{background:#f4f2ee;color:#0d0b0d;font:700 17px/1 Archivo,Arial,sans-serif;font-stretch:80%;padding:17px 24px;text-decoration:none}
     .home-link:hover{background:var(--lime)}
     footer{padding:22px 6vw;border-top:1px solid var(--line);display:flex;justify-content:space-between;color:var(--muted);font:15px Archivo,Arial,sans-serif;position:relative;z-index:2}
+    /* the lock is picked while the number turns like a dial, then it springs open. Times: 4 at 1.1 s, 0 at 1.5 s, 4 at 1.9 s, open at 2 s */
+    @media(prefers-reduced-motion:no-preference){
+    .lock404>i{position:absolute;inset:0;background:0 0/100% 100%}.sh{z-index:-1;background-image:url(/art/lock-shackle.webp)!important}
+    .p1{background-image:url(/art/lock-pick.webp)!important;transform-origin:66.9% 68.8%;animation:pick 2.7s backwards}
+    .p2{background-image:url(/art/lock-rake.webp)!important;transform-origin:75.4% 83.3%;animation:rake 2.7s backwards}
+    .lock404{animation:drop .5s cubic-bezier(.2,.9,.3,1.1) backwards,knock .16s 1.1s,knock .16s 1.5s,knock .3s 1.9s}
+    .sh{animation:open .45s 2s cubic-bezier(.2,2.1,.4,1) backwards}
+    @keyframes drop{from{transform:translateY(-70vh) rotate(-24deg)}}
+    @keyframes knock{30%{translate:2px 3px;rotate:1.6deg}70%{translate:-2px 0;rotate:-1.2deg}}
+    @keyframes open{from{transform:translate(3.17%,10.5%)}}
+    /* both picks go to the keyhole, work there and fall back when it opens */
+    @keyframes pick{0%,14%{translate:-60vw 10vh;rotate:-40deg}26%{translate:-3.4% -19.9%;rotate:8deg}32%,44%,56%,68%{translate:-3.4% -19.9%;rotate:13deg}38%,50%,62%{translate:-3.9% -19.2%;rotate:4deg}75%{translate:-3.4% -19.9%;rotate:8deg;animation-timing-function:cubic-bezier(.5,0,.7,1)}94%{translate:0 0;rotate:0deg}96%{translate:0 -1%;rotate:-2deg}to{translate:0 0;rotate:0deg}}
+    @keyframes rake{0%,10%{translate:-60vw 30vh;rotate:-70deg}23%{translate:-11.9% -34.3%;rotate:-34deg}35%,59%{translate:-11.9% -34.3%;rotate:-37deg}47%,71%{translate:-11.9% -34.3%;rotate:-32deg}75%{translate:-11.9% -34.3%;rotate:-40deg;animation-timing-function:cubic-bezier(.5,0,.7,1)}92%{translate:0 0;rotate:0deg}95%{translate:0 -1.5%;rotate:2deg}to{translate:0 0;rotate:0deg}}
+    /* the reels: the digits above the real one belong to ::before, one em apart */
+    .dial b{clip-path:inset(-.02em -.2em)}.dial i{position:relative;animation:reel 1.1s cubic-bezier(.25,.6,.35,1.04) backwards,lit .3s 2s backwards}
+    .dial i::before{content:'9\A 2\A 7\A 1\A 8\A 3\A 6\A 0\A 5';position:absolute;left:-1em;right:-1em;bottom:calc(100% + .11em);line-height:1;white-space:pre;text-align:center;animation:gone 0s 2.1s forwards}
+    .dial b:nth-child(2) i{animation-duration:1.5s,.3s}.dial b:nth-child(3) i{animation-duration:1.9s,.3s}
+    .dial b:nth-child(2) i::before{content:'3\A 6\A 1\A 9\A 4\A 7\A 2\A 8\A 5\A 1\A 6\A 9'}.dial b:nth-child(3) i::before{content:'8\A 5\A 0\A 7\A 2\A 9\A 6\A 1\A 3\A 8\A 0\A 5\A 7\A 2\A 9'}
+    .dial b{--n:9em}.dial b:nth-child(2){--n:12em}.dial b:nth-child(3){--n:15em}
+    @keyframes reel{from{transform:translateY(var(--n))}}@keyframes lit{from{color:#f4f2ee}}@keyframes gone{to{visibility:hidden}}
+    h1{animation:jump .4s 2s cubic-bezier(.3,1.6,.5,1) backwards}@keyframes jump{35%{scale:1.06}}
+    .msg,.home-link{animation:up .6s .25s cubic-bezier(.2,.8,.3,1) backwards}.home-link{animation-delay:.35s;transition:transform .15s,background .15s}.home-link:hover{transform:translateY(-4px)}
+    @keyframes up{from{transform:translateY(24px);opacity:0}}
+    }
     @media(max-width:760px){.nav nav{display:none}main{padding:40px 5vw 60px}footer{flex-direction:column;gap:8px}}
   </style>
 </head>
@@ -41,8 +67,8 @@
     <a class="pill" href="https://github.com/geevarghesekthomas84-sys" target="_blank" rel="noreferrer">GitHub ↗</a>
   </header>
   <main>
-    <img src="/art/lock.webp" alt="" width="700" height="700" class="lock404">
-    <h1>404</h1>
+    <div class="lock404" aria-hidden="true"><i class="sh"></i><picture><source media="(prefers-reduced-motion:no-preference)" srcset="/art/lock-body.webp"><img src="/art/lock.webp" alt="" width="760" height="760"></picture><i class="p2"></i><i class="p1"></i></div>
+    <h1><span class="sr">404</span><span class="dial" aria-hidden="true"><b><i>4</i></b><b><i>0</i></b><b><i>4</i></b></span></h1>
     <p class="msg">You found a way in, but there’s nothing behind this one. The page moved or never existed.</p>
     <a class="home-link" href="/">Back to the homepage</a>
   </main>
