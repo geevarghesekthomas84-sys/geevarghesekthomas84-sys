@@ -70,7 +70,7 @@ mark{color:inherit;background:linear-gradient(98deg,transparent .3em,var(--hl) .
 .next{background:#c9c9c7 url(/art/lib/wall.webp) top center/max(1300px,100%) auto;padding:clamp(50px,6vw,90px) 0 clamp(60px,7vw,110px)}
 .nh{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 30px;margin-bottom:18px}
 .nh h2{font:900 clamp(44px,5vw,76px)/.95 var(--cond);letter-spacing:-.025em;word-spacing:.08em}.nh a{font-weight:700;padding:10px 0;text-underline-offset:4px}.nh a:hover{color:#a3130d}
-.case{container-type:inline-size}.case .sh{--k:calc(100cqw/1010)}
+.case{container-type:inline-size}.case .sh{--k:calc(100cqw/860)}
 .gr h3{position:absolute;left:0;top:100%;z-index:3;height:calc(28*var(--k));margin-top:calc(6*var(--k));display:flex;align-items:center;white-space:nowrap;color:#fff;font:700 max(15px,calc(15*var(--k)))/1 Archivo,Arial,sans-serif}
 .out .sp{visibility:hidden}
 .out::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.78),rgba(0,0,0,.6))}
@@ -82,7 +82,7 @@ footer{background:#171717;color:#b9b3b0;padding:26px clamp(20px,4vw,72px);displa
 .open{--ow:min(calc(100vw - 2*clamp(20px,4vw,72px)),760px);margin-bottom:-90px}
 .read{padding-top:150px}
 .case{container-type:normal;overflow-x:auto;scrollbar-width:none;margin:0 calc(-1*clamp(20px,4vw,72px));padding:0 clamp(20px,4vw,72px) 26px}.case::-webkit-scrollbar{display:none}
-.case .sh{--k:.94px;width:980px}
+.case .sh{--k:.94px;width:790px}
 }
 @media(max-width:760px){
 .ti{white-space:normal;font-size:min(calc(var(--in)/var(--lw)*.96),25vw);line-height:.92;margin-bottom:.16em}
