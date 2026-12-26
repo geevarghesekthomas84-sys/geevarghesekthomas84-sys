@@ -17,10 +17,12 @@
   <meta name="twitter:image" content="https://itgg.space/og.jpg" />
   <meta property="og:type" content="article" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preload" as="image" href="/art/books/ghostkit.webp" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Bricolage+Grotesque:opsz,wght@12..96,700..800&family=Instrument+Serif&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/project.css?v=2" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Bruno+Ace&family=Instrument+Serif&family=Tektur:wght@700&family=Unbounded:wght@800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/book.css?v=1" />
+  <link rel="stylesheet" href="/project.css?v=5" />
   <link rel="stylesheet" href="/menu.css?v=7" />
   <script type="application/ld+json">
 {
@@ -39,46 +41,36 @@
 }
   </script>
 </head>
-<body>
-    <header class="nav">
+<body style="--bg:#8f1512;--fg:#f3f1ed;--ac:#121013;--hl:#ffb9b2;--pl:#8f1512;--pi:#ffffff;--ew:5.38;--lw:5.38">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="gg" viewBox="0 0 72 62"><path d="M30 44H14L6 36V12L14 4H36L42 8V11M64 26V20L58 16H36L28 24V48L36 56H58L64 50V38H48" fill="none" stroke="currentColor" stroke-width="8"/></symbol></svg>
+  <header class="nav">
     <a class="brand" href="/" aria-label="GG home"><img class="mark" src="/logo.svg" alt="" width="36" height="31"><span class="lock">Geevarghese<br>K Thomas</span></a>
-    <nav><a href="/#about">About</a><a href="/#work">Work</a><a href="/library.html">Library</a><a href="/#contact">Contact</a></nav>
-    <a class="pill" href="https://github.com/geevarghesekthomas84-sys" target="_blank" rel="noreferrer">GitHub ↗</a>
-  </header>
-  <main class="proj" style="--c:#3dffd0">
-    <p class="crumbs"><a href="/library.html">Library</a> / Red Team / GhostKit</p>
-    <div class="head">
-      <span class="num">06</span>
-      <div>
-        <h1>GhostKit</h1>
-        <p class="tagline">Portable offensive security suite for USB</p>
-      </div>
+    <div class="nav-links">
+      <a href="/#about">About</a>
+      <a href="/#work">Work</a>
+      <a class="active" href="/library.html">Library</a>
+      <a href="/#contact">Contact</a>
     </div>
-    <div class="actions"><a class="btn-primary" href="https://github.com/geevarghesekthomas84-sys/GhostKit" target="_blank" rel="noreferrer">View on GitHub ↗</a></div>
-    <div class="cols">
-      <div class="left">
-        <p class="intro">A drop-and-run toolkit for field operations that carries its own tooling and an offline AI assistant on a USB drive.</p>
-        <div class="ticket">
-          <h2>What it does</h2>
-          <ul class="feats"><li><b>01</b><span>AI-assisted network auditing with Nmap</span></li><li><b>02</b><span>Web vulnerability scanning with Nuclei</span></li><li><b>03</b><span>Packet analysis with Wireshark</span></li><li><b>04</b><span>Offline AI security assistant powered by local LLMs</span></li><li><b>05</b><span>Runs from a USB drive</span></li></ul>
-          <div class="barcode"></div>
-        </div>
-        <h2 class="lbl">Built with</h2>
-        <div class="tech"><span>Python</span><span>Nmap</span><span>Nuclei</span><span>Wireshark</span><span>Local LLMs</span></div>
-      </div>
-      <div class="vis" aria-hidden="true">
-        <div class="vis-bg"></div>
-        <div class="vis-win"><div class="bar"><i></i><i></i><i></i><span>terminal</span></div><code>$ ghostkit audit --net 192.168.1.0/24
+    <a class="gh-link" href="https://github.com/geevarghesekthomas84-sys" target="_blank" rel="noreferrer">GitHub ↗</a>
+  </header>
+  <main>
+    <header class="hero h-d"><div class="wrap">
+      <p class="crumbs"><a href="/library.html">Library</a> / Red Team</p>
+      <h1 class="ti t-d">GhostKit</h1>
+      <div class="lead"><p class="tagline">Portable offensive security suite for USB</p><p class="acts"><a href="https://github.com/geevarghesekthomas84-sys/GhostKit" target="_blank" rel="noreferrer">View on GitHub</a></p></div>
+      <div class="open" aria-hidden="true" style="--sp:url(/art/books/ghostkit.webp)"><div class="boards"></div><div class="pg pr2"></div><div class="leaf"><div class="pg pl2"></div><div class="cov t-d"><span>GhostKit</span></div></div></div>
+    </div></header>
+    <section class="read"><div class="wrap spread">
+      <div><p class="intro">A drop-and-run toolkit for field operations that carries its own tooling and an <mark>offline AI assistant on a USB drive</mark>.</p><h2 class="small">Built with</h2><p class="with">Python, Nmap, Nuclei, Wireshark, Local LLMs</p></div>
+      <div><h2 class="t-d">What it does</h2><ul class="feats"><li><mark>AI-assisted network auditing</mark> with Nmap</li><li>Web vulnerability scanning with Nuclei</li><li>Packet analysis with Wireshark</li><li>Offline AI security assistant powered by local LLMs</li><li><mark>Runs from a USB drive</mark></li></ul></div>
+    </div></section>
+    <section class="plate"><div class="wrap"><pre><b>$ ghostkit audit --net 192.168.1.0/24</b>
 [*] nmap sweep running
 [*] nuclei templates loaded
-assistant: offline</code></div>
-        <svg class="sticker" viewBox="0 0 100 100"><polygon points="98.0,50.0 79.2,56.7 93.2,70.8 73.5,68.7 79.9,87.5 63.0,77.0 60.7,96.8 50.0,80.0 39.3,96.8 37.0,77.0 20.1,87.5 26.5,68.7 6.8,70.8 20.8,56.7 2.0,50.0 20.8,43.3 6.8,29.2 26.5,31.3 20.1,12.5 37.0,23.0 39.3,3.2 50.0,20.0 60.7,3.2 63.0,23.0 79.9,12.5 73.5,31.3 93.2,29.2 79.2,43.3"/></svg>
-      </div>
-    </div>
-    <h2 class="lbl more">More projects</h2>
-    <div class="related"><a href="redpilot.html" style="--c:#eb2820"><em>01</em><b>RedPilot</b><small>AI-orchestrated offensive security framework</small></a><a href="cyberforge.html" style="--c:#4aa8ff"><em>03</em><b>CyberForge</b><small>Zero-dependency cybersecurity toolkit in one Python file</small></a></div>
+assistant: offline</pre></div></section>
+    <section class="next"><div class="wrap"><div class="nh"><h2>Pick another book</h2><a href="/library.html#ghostkit">See all 28 in the library</a></div><div class="case"><div class="sh"><section class="gr"><h3>Red Team</h3><ul><li class="b k-a" style="--w:66;--h:262;--bg:#121013;--fg:#f3f1ed;--ac:#eb2820;--fs:39.6"><a class="sp" href="/projects/gg-suite.html"><b>GG Suite</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a></li><li class="b k-b" style="--w:80;--h:276;--bg:#eb2820;--fg:#121013;--ac:#f3f1ed;--fs:43.7"><a class="sp" href="/projects/redpilot.html"><b>RedPilot</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a></li><li class="b k-d out" style="--w:62;--h:268;--bg:#8f1512;--fg:#f3f1ed;--ac:#121013;--fs:28.4"><span class="sp" aria-current="page"><b>GhostKit</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></span></li></ul></section><section class="gr"><h3>Simulators</h3><ul><li class="b k-d" style="--w:74;--h:270;--bg:#17b3a3;--fg:#121013;--ac:#f3f1ed;--fs:38.3"><a class="sp" href="/projects/pinout.html"><b>Pinout</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a></li><li class="b k-f" style="--w:60;--h:250;--bg:#eb2820;--fg:#f3f1ed;--ac:#121013;--fs:32.1"><a class="sp" href="/projects/airframe.html"><b>Airframe</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a></li><li class="b k-b" style="--w:68;--h:276;--bg:#5a2bd0;--fg:#f3f1ed;--ac:#ffc917;--fs:40.8"><a class="sp" href="/projects/netpulse.html"><b>NetPulse</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a></li><li class="b k-a" style="--w:64;--h:258;--bg:#ff7a1a;--fg:#121013;--ac:#f3f1ed;--fs:17.8"><a class="sp" href="/projects/flipper-zero-workshop.html"><b>Flipper Zero Workshop</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a></li><li class="b k-c" style="--w:62;--h:272;--bg:#0d6b45;--fg:#f3f1ed;--ac:#f24e6b;--fs:18.2"><a class="sp" href="/projects/raspberry-pi-5-workshop.html"><b>Raspberry Pi 5 Workshop</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a></li><li class="b k-e" style="--w:56;--h:240;--bg:#121013;--fg:#f3f1ed;--ac:#eb2820;--fs:14.1"><a class="sp" href="/projects/esp32-workshop.html"><b>ESP32 Workshop</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a></li></ul></section><section class="gr"><h3>AI</h3><ul><li class="b k-b" style="--w:66;--h:268;--bg:#c8ff4a;--fg:#121013;--ac:#121013;--fs:39.6"><a class="sp" href="/projects/gria-ai.html"><b>Gria-AI</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a></li></ul></section><section class="gr"><h3>Tools</h3><ul><li class="b k-f" style="--w:66;--h:258;--bg:#ffc917;--fg:#121013;--ac:#f3f1ed;--fs:19.1"><a class="sp" href="/projects/material-atlas.html"><b>Material Atlas</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a></li><li class="b k-b" style="--w:74;--h:276;--bg:#121013;--fg:#ffc917;--ac:#ffc917;--fs:35.0"><a class="sp" href="/projects/cyberforge.html"><b>CyberForge</b><svg class="im" aria-hidden="true"><use href="#gg"/></svg></a></li></ul></section><img class="pr pr-lock" src="/art/lib/lock.webp" alt=""></div></div></div></section>
   </main>
-  <footer><span>© 2026 Geevarghese K Thomas</span><span><a href="/library.html">GG / PROJECT LIBRARY</a></span></footer>
+  <footer><span>© 2026 Geevarghese K Thomas</span><a href="/library.html">Library</a></footer>
   <script src="/menu.js?v=5" defer></script>
 </body>
 </html>
