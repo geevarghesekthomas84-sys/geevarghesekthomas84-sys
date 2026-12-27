@@ -205,6 +205,7 @@ Free, open-source web security testing suite on the ZAP engine — intercepting 
 
 | | Credential | Issuer | Issued | |
 |:-:|:--|:--|:--|:--|
+| 🟨 | **Time Series** | Kaggle | Dec 2026 | [certificate ↗](https://www.kaggle.com/learn/certification/geevarghesethomas/time-series) |
 | 🟩 | **Feature Engineering** | Kaggle | Dec 2026 | [certificate ↗](https://www.kaggle.com/learn/certification/geevarghesethomas/feature-engineering) |
 | 🟦 | **Intro to Programming** | Kaggle | Dec 2026 | [certificate ↗](https://www.kaggle.com/learn/certification/geevarghesethomas/intro-to-programming) |
 | 🩷 | **Teach Teens Computing: Cybersecurity** | Raspberry Pi Foundation | Dec 2026 | [certificate ↗](https://itgg.space/certs/raspberry-pi-teach-teens-cybersecurity.pdf) |

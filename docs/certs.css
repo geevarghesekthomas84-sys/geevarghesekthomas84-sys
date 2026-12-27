@@ -24,7 +24,7 @@
 .tb{height:100%;width:44px;margin-left:auto;fill:currentColor;background:var(--b)}
 .tk a:hover .tk-s,.tk a:focus-visible .tk-s{transform:translateX(12px) rotate(4deg)}
 .certs2 :focus-visible{outline-color:#0b0d0a}
-.ct{position:relative;width:min(88%,1000px);height:auto;margin:-300px 0 0 clamp(0px,9vw,120px)}
+.ct{position:relative;width:min(88%,1000px);height:auto;margin:-265px 0 0 clamp(0px,9vw,120px)}
 .wall{background:#1b1a19 url(art/wall.webp) center/cover;padding:clamp(40px,4.2vw,64px) var(--pad) clamp(50px,5vw,80px);box-shadow:inset 0 22px 26px -18px rgba(0,0,0,.7)}
 .wall ul{display:flex;justify-content:center;gap:clamp(20px,3.2vw,54px);max-width:1200px;margin:auto}
 .wall li{flex:1;max-width:352px}
