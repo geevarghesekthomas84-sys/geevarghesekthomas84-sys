@@ -2,7 +2,7 @@
 (function(){
   var sec=document.querySelector('.certs2');
   if(!sec||!window.IntersectionObserver||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
-  var all=function(s,r){return [].slice.call((r||sec).querySelectorAll(s))},M={"gg":{"b":[188,122,699,634],"w":317,"h":317,"c":8,"n":31},"lk":{"b":[237,307,630,853],"w":267,"h":371,"c":5,"n":15},"off":{"b":[160,86,730,312],"w":456,"h":181,"c":1,"n":1},"lit":{"b":[6,5,813,919],"w":807,"h":914,"c":1,"n":1}};
+  var all=function(s,r){return [].slice.call((r||sec).querySelectorAll(s))},M={"gg":{"b":[188,122,699,634],"w":317,"h":317,"c":8,"n":31},"lk":{"b":[237,307,630,853],"w":267,"h":371,"c":5,"n":15},"off":{"b":[160,86,730,312],"w":456,"h":181,"c":1,"n":1},"lit":{"b":[7,6,813,916],"w":806,"h":910,"c":1,"n":1}};
   sec.classList.add('live');
 
   /* ---- tickets */
@@ -58,7 +58,7 @@
     put(P[2],'line',null,'<svg viewBox="0 0 900 1290"><path d="M90 26H820L874 80V990L830 1036H70L26 990V300L60 266V56Z" pathLength="100"/></svg>');
     P.forEach(function(a){put(a,'sheen')});
     film(P[0],M.lk,'poster-btf-lock.webp',2.5);card(P[0],M.off,'poster-btf-off.webp','off');
-    card(P[1],M.lit,'poster-crta-lit.webp','lit');film(P[2],M.gg,'poster-csf-gg.webp',2.7);
+    card(P[1],M.lit,'poster-crta-lit-2.webp','lit');film(P[2],M.gg,'poster-csf-gg.webp',2.7);
   },{rootMargin:'700px 0px'});near.observe(wall);
   new IntersectionObserver(function(l){run=l[l.length-1].isIntersecting;wall.classList.toggle('still',!run);if(run)beat()}).observe(wall);
   var going=0,last=0;
