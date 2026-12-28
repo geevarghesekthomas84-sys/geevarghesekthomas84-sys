@@ -205,6 +205,7 @@ Free, open-source web security testing suite on the ZAP engine — intercepting 
 
 | | Credential | Issuer | Issued | |
 |:-:|:--|:--|:--|:--|
+| 🟧 | **Claude Code 101** | Claude Academy | Dec 2026 | [`847202d9a9d44751719231aa007dfa48` ↗](https://academy.claude.com/verify/847202d9a9d44751719231aa007dfa48) |
 | 🟨 | **Time Series** | Kaggle | Dec 2026 | [certificate ↗](https://www.kaggle.com/learn/certification/geevarghesethomas/time-series) |
 | 🟩 | **Feature Engineering** | Kaggle | Dec 2026 | [certificate ↗](https://www.kaggle.com/learn/certification/geevarghesethomas/feature-engineering) |
 | 🟦 | **Intro to Programming** | Kaggle | Dec 2026 | [certificate ↗](https://www.kaggle.com/learn/certification/geevarghesethomas/intro-to-programming) |
