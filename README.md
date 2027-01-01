@@ -178,9 +178,18 @@ Free, open-source web security testing suite on the ZAP engine — intercepting 
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### `16` ✂️ [caniskip](https://caniskip.itgg.space)
+npm now blocks install scripts and asks you which ones to allow. This is the list that tells you: every install script in the 20,000 most downloaded packages, read one by one, most of them tested, and checked again daily. Drop in your lockfile to check a whole project.
+<br><img src="https://img.shields.io/badge/JavaScript-0b0c0b?style=flat-square&logo=javascript&logoColor=c8ff4a"/> <img src="https://img.shields.io/badge/Blue_Team-4aa8ff?style=flat-square"/> <a href="https://caniskip.itgg.space"><img src="https://img.shields.io/badge/live_site_↗-c8ff4a?style=flat-square&labelColor=0b0c0b"/></a>
+
+</td>
+</tr>
 </table>
 
-<p align="center"><a href="https://itgg.space/library.html"><b>→ see all 28 projects in the library</b></a></p>
+<p align="center"><a href="https://itgg.space/library.html"><b>→ see all 29 projects in the library</b></a></p>
 
 <!-- ═════════════ SKILLS & TOOLKIT ═════════════ -->
 ## ✦ Skills & toolkit

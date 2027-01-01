@@ -122,7 +122,7 @@
     if(calm||!g||!window.IntersectionObserver||(navigator.connection&&navigator.connection.saveData))return;
     cv.width=1080;cv.height=843;cv.setAttribute('aria-hidden','true');bk.append(cv);bk.classList.add('wait');
     function draw(i){g.clearRect(0,0,1080,843);g.drawImage(pics[i],0,0)}
-    function get(i){return new Promise(function(ok,no){var m=pics[i]=new Image();m.onload=function(){(m.decode?m.decode():Promise.resolve()).then(ok,ok)};m.onerror=no;m.src='/art/lib/open/'+(i<10?'0':'')+i+'.webp'})}
+    function get(i){return new Promise(function(ok,no){var m=pics[i]=new Image();m.onload=function(){(m.decode?m.decode():Promise.resolve()).then(ok,ok)};m.onerror=no;m.src='/art/lib/open/'+(i<10?'0':'')+i+'.webp?v=2'})}
     function give(){run++;bk.classList.remove('wait')}
     function play(){
       if(!ready||!seen||!bk.classList.contains('wait'))return;
